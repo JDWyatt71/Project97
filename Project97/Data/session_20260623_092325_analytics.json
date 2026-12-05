@@ -1,0 +1,47 @@
+[
+  {
+    "event_type": "upgrade_chosen",
+    "timestamp_utc": "2026-06-23T09:23:28.3497983Z",
+    "data": {
+      "level": 1,
+      "type": "move_unlock",
+      "value": "Block",
+      "run_id": "0eeddede-f57d-482d-b495-ccae809f5ef9",
+      "sessionId": "4a4b64cc-bbeb-4dbb-bbe3-48a4cd6d3cce"
+    }
+  },
+  {
+    "event_type": "fight_start",
+    "timestamp_utc": "2026-06-23T09:23:28.3533305Z",
+    "data": {
+      "fight_id": "82ee27c8-a308-4c2c-bf95-c4702d08d64f",
+      "stage_id": "82ee27c8-a308-4c2c-bf95-c4702d08d64f",
+      "start_time": 6.995335,
+      "sessionId": "4a4b64cc-bbeb-4dbb-bbe3-48a4cd6d3cce"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-23T09:23:32.2381909Z",
+    "data": {
+      "move_name": "Underpunch",
+      "sessionId": "4a4b64cc-bbeb-4dbb-bbe3-48a4cd6d3cce",
+      "user_type": "Player (Character)",
+      "attack_result": "hit",
+      "total_damage": 8,
+      "target_type": "Dojo Challenger (Character)"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-23T09:23:33.2277760Z",
+    "data": {
+      "move_name": "Low Spin Kick",
+      "sessionId": "4a4b64cc-bbeb-4dbb-bbe3-48a4cd6d3cce",
+      "user_type": "Dojo Challenger (Character)",
+      "attack_result": "dodged",
+      "total_damage": 0,
+      "target_type": "Player (Character)"
+    }
+  }
+]

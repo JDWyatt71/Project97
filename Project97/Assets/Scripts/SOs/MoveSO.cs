@@ -4,7 +4,9 @@ using System.Collections;
 using UnityEngine;
 using System.Text;
 using System.Reflection;
-
+using System;
+using Unity.VisualScripting;
+[Serializable]
 public abstract class MoveSO : ScriptableObject
 {
     public MoveType moveType;

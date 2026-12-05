@@ -1,0 +1,12 @@
+[
+  {
+    "event_type": "run_start",
+    "timestamp_utc": "2026-06-21T15:25:21.5828110Z",
+    "data": {
+      "run_id": "c4fcecb3-6cae-4c5c-a4f7-549a9d10d654",
+      "difficulty": "Normal",
+      "start_time": 1.25071311,
+      "sessionId": "5c4c73f7-5b00-482d-b599-aae82c40a4f0"
+    }
+  }
+]

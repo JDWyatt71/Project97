@@ -1,0 +1,89 @@
+[
+  {
+    "event_type": "upgrade_chosen",
+    "timestamp_utc": "2026-12-01T18:22:18.5409213Z",
+    "data": {
+      "level": 1,
+      "type": "move_unlock",
+      "value": "Guard",
+      "run_id": "edf8e420-e90a-480a-9f0b-6389f60619b6",
+      "sessionId": "9f479e56-7f2a-4590-aba1-0a7633d5694d"
+    }
+  },
+  {
+    "event_type": "fight_start",
+    "timestamp_utc": "2026-12-01T18:22:18.5435087Z",
+    "data": {
+      "fight_id": "45d0ccae-0478-4dcc-9d1f-728d61594618",
+      "stage_id": "45d0ccae-0478-4dcc-9d1f-728d61594618",
+      "start_time": 14.691699,
+      "sessionId": "9f479e56-7f2a-4590-aba1-0a7633d5694d"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-12-01T18:22:22.4580250Z",
+    "data": {
+      "move_name": "Low Spin Kick",
+      "sessionId": "9f479e56-7f2a-4590-aba1-0a7633d5694d",
+      "user_type": "Player (Character)",
+      "attack_result": "hit",
+      "total_damage": 8,
+      "target_type": "Dojo Challenger (Character)"
+    }
+  },
+  {
+    "event_type": "fight_end",
+    "timestamp_utc": "2026-12-01T18:22:23.4608701Z",
+    "data": {
+      "fight_id": "45d0ccae-0478-4dcc-9d1f-728d61594618",
+      "run_id": "edf8e420-e90a-480a-9f0b-6389f60619b6",
+      "battle_time": 5,
+      "turns": 1,
+      "attack_attempts": 1,
+      "attack_success": 1,
+      "defend_attempts": 0,
+      "defend_success": 0,
+      "hp_left": 150,
+      "player_died": false,
+      "level": 0,
+      "sessionId": "9f479e56-7f2a-4590-aba1-0a7633d5694d"
+    }
+  },
+  {
+    "event_type": "stage_complete",
+    "timestamp_utc": "2026-12-01T18:22:23.4689108Z",
+    "data": {
+      "fight_id": "45d0ccae-0478-4dcc-9d1f-728d61594618",
+      "sessionId": "9f479e56-7f2a-4590-aba1-0a7633d5694d"
+    }
+  },
+  {
+    "event_type": "upgrade_chosen",
+    "timestamp_utc": "2026-12-01T18:22:25.3307370Z",
+    "data": {
+      "level": 2,
+      "type": "move_unlock",
+      "value": "Low Push Kick",
+      "run_id": "edf8e420-e90a-480a-9f0b-6389f60619b6",
+      "sessionId": "9f479e56-7f2a-4590-aba1-0a7633d5694d"
+    }
+  },
+  {
+    "event_type": "fight_start",
+    "timestamp_utc": "2026-12-01T18:22:25.3322680Z",
+    "data": {
+      "fight_id": "c4d12b6a-a883-44df-aa74-31d3165c6e01",
+      "stage_id": "c4d12b6a-a883-44df-aa74-31d3165c6e01",
+      "start_time": 21.4825077,
+      "sessionId": "9f479e56-7f2a-4590-aba1-0a7633d5694d"
+    }
+  },
+  {
+    "event_type": "game_quit",
+    "timestamp_utc": "2026-12-01T18:22:31.4835442Z",
+    "data": {
+      "sessionId": "9f479e56-7f2a-4590-aba1-0a7633d5694d"
+    }
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "event_type": "upgrade_chosen",
+    "timestamp_utc": "2026-12-01T19:10:21.9766767Z",
+    "data": {
+      "level": 2,
+      "type": "move_unlock",
+      "value": "Low Spin Kick",
+      "run_id": null,
+      "sessionId": null
+    }
+  },
+  {
+    "event_type": "fight_start",
+    "timestamp_utc": "2026-12-01T19:10:21.9817787Z",
+    "data": {
+      "fight_id": "09cdd0cc-6df8-4935-98b3-fc297b86d1f5",
+      "stage_id": "09cdd0cc-6df8-4935-98b3-fc297b86d1f5",
+      "start_time": 2.965348,
+      "sessionId": null
+    }
+  },
+  {
+    "event_type": "game_quit",
+    "timestamp_utc": "2026-12-01T19:10:25.3688722Z",
+    "data": {
+      "sessionId": null
+    }
+  }
+]

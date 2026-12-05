@@ -1,0 +1,47 @@
+[
+  {
+    "event_type": "upgrade_chosen",
+    "timestamp_utc": "2026-06-20T16:46:09.0088804Z",
+    "data": {
+      "level": 1,
+      "type": "move_unlock",
+      "value": "Block",
+      "run_id": "75132c52-9c46-4342-8733-4ce1f4804216",
+      "sessionId": "d618963c-b4bb-4d9b-869a-9530b9a77735"
+    }
+  },
+  {
+    "event_type": "fight_start",
+    "timestamp_utc": "2026-06-20T16:46:09.0124223Z",
+    "data": {
+      "fight_id": "f6d7817d-5536-4c03-ad25-a2abf613453b",
+      "stage_id": "f6d7817d-5536-4c03-ad25-a2abf613453b",
+      "start_time": 3.11774087,
+      "sessionId": "d618963c-b4bb-4d9b-869a-9530b9a77735"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-20T16:46:11.2895860Z",
+    "data": {
+      "move_name": "Medium Punch",
+      "sessionId": "d618963c-b4bb-4d9b-869a-9530b9a77735",
+      "user_type": "Dojo Challenger (Character)",
+      "attack_result": "blocked",
+      "total_damage": 2,
+      "target_type": "Player (Character)"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-20T16:46:12.2838342Z",
+    "data": {
+      "move_name": "Medium Spin Kick",
+      "sessionId": "d618963c-b4bb-4d9b-869a-9530b9a77735",
+      "user_type": "Dojo Challenger (Character)",
+      "attack_result": "blocked",
+      "total_damage": 7,
+      "target_type": "Player (Character)"
+    }
+  }
+]

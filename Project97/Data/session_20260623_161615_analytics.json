@@ -1,0 +1,115 @@
+[
+  {
+    "event_type": "upgrade_chosen",
+    "timestamp_utc": "2026-06-23T16:16:17.8786476Z",
+    "data": {
+      "level": 1,
+      "type": "move_unlock",
+      "value": "Block",
+      "run_id": "09ebfa7f-54c0-4b30-8c1b-1d9714b6cd19",
+      "sessionId": "c7b2c320-2ffe-41db-a9e3-ffb9e10cb551"
+    }
+  },
+  {
+    "event_type": "fight_start",
+    "timestamp_utc": "2026-06-23T16:16:17.8819711Z",
+    "data": {
+      "fight_id": "54238b1c-93cf-4b5d-979f-f0d29ce18ba5",
+      "stage_id": "54238b1c-93cf-4b5d-979f-f0d29ce18ba5",
+      "start_time": 2.916549,
+      "sessionId": "c7b2c320-2ffe-41db-a9e3-ffb9e10cb551"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-23T16:16:27.9187321Z",
+    "data": {
+      "move_name": "High Push Kick",
+      "sessionId": "c7b2c320-2ffe-41db-a9e3-ffb9e10cb551",
+      "user_type": "Player (Character)",
+      "attack_result": "dodged",
+      "total_damage": 0,
+      "target_type": "Dojo Challenger (Character)"
+    }
+  },
+  {
+    "event_type": "status_applied",
+    "timestamp_utc": "2026-06-23T16:16:28.9340806Z",
+    "data": {
+      "status_name": "Bind",
+      "sessionId": "c7b2c320-2ffe-41db-a9e3-ffb9e10cb551",
+      "target_type": "Player (Character)",
+      "source_move": "Pummel"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-23T16:16:28.9340806Z",
+    "data": {
+      "move_name": "Pummel",
+      "sessionId": "c7b2c320-2ffe-41db-a9e3-ffb9e10cb551",
+      "user_type": "Dojo Challenger (Character)",
+      "attack_result": "hit",
+      "total_damage": 3,
+      "target_type": "Player (Character)"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-23T16:16:33.9387909Z",
+    "data": {
+      "move_name": "Low Spin Kick",
+      "sessionId": "c7b2c320-2ffe-41db-a9e3-ffb9e10cb551",
+      "user_type": "Player (Character)",
+      "attack_result": "hit",
+      "total_damage": 8,
+      "target_type": "Dojo Challenger (Character)"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-23T16:16:34.9433909Z",
+    "data": {
+      "move_name": "Medium Punch",
+      "sessionId": "c7b2c320-2ffe-41db-a9e3-ffb9e10cb551",
+      "user_type": "Dojo Challenger (Character)",
+      "attack_result": "hit",
+      "total_damage": 4,
+      "target_type": "Player (Character)"
+    }
+  },
+  {
+    "event_type": "status_applied",
+    "timestamp_utc": "2026-06-23T16:16:45.1137050Z",
+    "data": {
+      "status_name": "Wind",
+      "sessionId": "c7b2c320-2ffe-41db-a9e3-ffb9e10cb551",
+      "target_type": "Dojo Challenger (Character)",
+      "source_move": "Underpunch"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-23T16:16:45.1137050Z",
+    "data": {
+      "move_name": "Underpunch",
+      "sessionId": "c7b2c320-2ffe-41db-a9e3-ffb9e10cb551",
+      "user_type": "Player (Character)",
+      "attack_result": "guardedHit",
+      "total_damage": 5,
+      "target_type": "Dojo Challenger (Character)"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-23T16:16:46.1205540Z",
+    "data": {
+      "move_name": "High Punch",
+      "sessionId": "c7b2c320-2ffe-41db-a9e3-ffb9e10cb551",
+      "user_type": "Player (Character)",
+      "attack_result": "hit",
+      "total_damage": 3,
+      "target_type": "Dojo Challenger (Character)"
+    }
+  }
+]

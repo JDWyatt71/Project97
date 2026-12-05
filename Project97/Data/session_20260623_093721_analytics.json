@@ -1,0 +1,81 @@
+[
+  {
+    "event_type": "upgrade_chosen",
+    "timestamp_utc": "2026-06-23T09:37:25.0767125Z",
+    "data": {
+      "level": 1,
+      "type": "move_unlock",
+      "value": "Foot Shuffle",
+      "run_id": "53a5b58b-90db-4b1c-a900-5820f76cc464",
+      "sessionId": "3383cc5b-386a-457b-a15e-3a0901bea7c3"
+    }
+  },
+  {
+    "event_type": "fight_start",
+    "timestamp_utc": "2026-06-23T09:37:25.0802801Z",
+    "data": {
+      "fight_id": "9d59c1ec-331d-4b83-b30b-f41301fdd5d0",
+      "stage_id": "9d59c1ec-331d-4b83-b30b-f41301fdd5d0",
+      "start_time": 4.121181,
+      "sessionId": "3383cc5b-386a-457b-a15e-3a0901bea7c3"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-23T09:37:29.5840426Z",
+    "data": {
+      "move_name": "Medium Push Kick",
+      "sessionId": "3383cc5b-386a-457b-a15e-3a0901bea7c3",
+      "user_type": "Player (Character)",
+      "attack_result": "dodged",
+      "total_damage": 0,
+      "target_type": "Dojo Challenger (Character)"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-23T09:37:30.5875234Z",
+    "data": {
+      "move_name": "Medium Spin Kick",
+      "sessionId": "3383cc5b-386a-457b-a15e-3a0901bea7c3",
+      "user_type": "Dojo Challenger (Character)",
+      "attack_result": "hit",
+      "total_damage": 7,
+      "target_type": "Player (Character)"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-23T09:37:33.7819356Z",
+    "data": {
+      "move_name": "Low Spin Kick",
+      "sessionId": "3383cc5b-386a-457b-a15e-3a0901bea7c3",
+      "user_type": "Player (Character)",
+      "attack_result": "hit",
+      "total_damage": 7,
+      "target_type": "Dojo Challenger (Character)"
+    }
+  },
+  {
+    "event_type": "status_applied",
+    "timestamp_utc": "2026-06-23T09:37:34.7908478Z",
+    "data": {
+      "status_name": "Wind",
+      "sessionId": "3383cc5b-386a-457b-a15e-3a0901bea7c3",
+      "target_type": "Player (Character)",
+      "source_move": "Medium Push Kick"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-23T09:37:34.7908478Z",
+    "data": {
+      "move_name": "Medium Push Kick",
+      "sessionId": "3383cc5b-386a-457b-a15e-3a0901bea7c3",
+      "user_type": "Dojo Challenger (Character)",
+      "attack_result": "hit",
+      "total_damage": 6,
+      "target_type": "Player (Character)"
+    }
+  }
+]

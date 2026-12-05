@@ -4245,6 +4245,7 @@ MonoBehaviour:
   - {fileID: 0}
   - {fileID: 0}
   - {fileID: 8661956374862147123, guid: 05df2aaadd01f8148a689f4f9c6cab47, type: 3}
+  - {fileID: -2028966368, guid: 18d8511766580794eb2fe61311af364f, type: 3}
   effectItemPf: {fileID: 3594281168041998602, guid: 14dddced8dd68c445bf2910f465e5c27, type: 3}
   greenColour: {r: 0.057137664, g: 0.67295593, b: 0.06394318, a: 1}
 --- !u!4 &1356588626
@@ -5715,6 +5716,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeScreenUI
   itemsRequired: 2
+  movesRequired: 3
   itemTemplate: {fileID: 8111996514218801231, guid: 8baace57db0d8ac41b2c4549bf5cdf3e, type: 3}
   itemContainerTransform: {fileID: 955621792}
   itemScreen: {fileID: 1047721789}

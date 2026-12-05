@@ -1,0 +1,99 @@
+[
+  {
+    "event_type": "upgrade_chosen",
+    "timestamp_utc": "2026-12-01T20:19:38.9900651Z",
+    "data": {
+      "level": 1,
+      "type": "move_unlock",
+      "value": "Block",
+      "run_id": "f8b75ab5-5e83-4ff0-8f5e-c0faae41a93f",
+      "sessionId": "3850f0b3-88d7-4fcf-a34b-3e51ed35c1db"
+    }
+  },
+  {
+    "event_type": "fight_start",
+    "timestamp_utc": "2026-12-01T20:19:38.9937083Z",
+    "data": {
+      "fight_id": "0a8440ac-62c3-4f77-b420-5498ab215141",
+      "stage_id": "0a8440ac-62c3-4f77-b420-5498ab215141",
+      "start_time": 5.71351242,
+      "sessionId": "3850f0b3-88d7-4fcf-a34b-3e51ed35c1db"
+    }
+  },
+  {
+    "event_type": "status_applied",
+    "timestamp_utc": "2026-12-01T20:19:44.1425785Z",
+    "data": {
+      "status_name": "Slow",
+      "sessionId": "3850f0b3-88d7-4fcf-a34b-3e51ed35c1db",
+      "target_type": "Dojo Challenger (Character)",
+      "source_move": "Low Spin Kick"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-12-01T20:19:44.1425785Z",
+    "data": {
+      "move_name": "Low Spin Kick",
+      "sessionId": "3850f0b3-88d7-4fcf-a34b-3e51ed35c1db",
+      "user_type": "Player (Character)",
+      "attack_result": "hit",
+      "total_damage": 6,
+      "target_type": "Dojo Challenger (Character)"
+    }
+  },
+  {
+    "event_type": "fight_end",
+    "timestamp_utc": "2026-12-01T20:19:45.1427810Z",
+    "data": {
+      "fight_id": "0a8440ac-62c3-4f77-b420-5498ab215141",
+      "run_id": "f8b75ab5-5e83-4ff0-8f5e-c0faae41a93f",
+      "battle_time": 6,
+      "turns": 1,
+      "attack_attempts": 1,
+      "attack_success": 1,
+      "defend_attempts": 0,
+      "defend_success": 0,
+      "hp_left": 150,
+      "player_died": false,
+      "level": 0,
+      "sessionId": "3850f0b3-88d7-4fcf-a34b-3e51ed35c1db"
+    }
+  },
+  {
+    "event_type": "stage_complete",
+    "timestamp_utc": "2026-12-01T20:19:45.1542631Z",
+    "data": {
+      "fight_id": "0a8440ac-62c3-4f77-b420-5498ab215141",
+      "sessionId": "3850f0b3-88d7-4fcf-a34b-3e51ed35c1db"
+    }
+  },
+  {
+    "event_type": "upgrade_chosen",
+    "timestamp_utc": "2026-12-01T20:19:46.8870250Z",
+    "data": {
+      "level": 2,
+      "type": "move_unlock",
+      "value": "Low Push Kick",
+      "run_id": "f8b75ab5-5e83-4ff0-8f5e-c0faae41a93f",
+      "sessionId": "3850f0b3-88d7-4fcf-a34b-3e51ed35c1db"
+    }
+  },
+  {
+    "event_type": "fight_start",
+    "timestamp_utc": "2026-12-01T20:19:46.8885412Z",
+    "data": {
+      "fight_id": "f9ddd93c-44dc-4733-b1ee-d058d9d527ae",
+      "stage_id": "f9ddd93c-44dc-4733-b1ee-d058d9d527ae",
+      "start_time": 13.6121311,
+      "sessionId": "3850f0b3-88d7-4fcf-a34b-3e51ed35c1db"
+    }
+  },
+  {
+    "event_type": "game_quit",
+    "timestamp_utc": "2026-12-01T20:19:53.6801800Z",
+    "data": {
+      "sessionId": "3850f0b3-88d7-4fcf-a34b-3e51ed35c1db"
+    }
+  }
+]

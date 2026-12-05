@@ -1,0 +1,76 @@
+[
+  {
+    "event_type": "upgrade_chosen",
+    "timestamp_utc": "2026-06-21T15:07:44.9660709Z",
+    "data": {
+      "level": 1,
+      "type": "move_unlock",
+      "value": "Block",
+      "run_id": "33e3c047-b5e5-4536-9bf6-8b29e5296b45",
+      "sessionId": "53d5b0a7-6694-4892-b1b0-84802f5d7429"
+    }
+  },
+  {
+    "event_type": "fight_start",
+    "timestamp_utc": "2026-06-21T15:07:44.9686180Z",
+    "data": {
+      "fight_id": "08943eed-2df3-4f01-97ff-3ba7950566ed",
+      "stage_id": "08943eed-2df3-4f01-97ff-3ba7950566ed",
+      "start_time": 5.892338,
+      "sessionId": "53d5b0a7-6694-4892-b1b0-84802f5d7429"
+    }
+  },
+  {
+    "event_type": "status_applied",
+    "timestamp_utc": "2026-06-21T15:07:48.9258862Z",
+    "data": {
+      "status_name": "Bind",
+      "sessionId": "53d5b0a7-6694-4892-b1b0-84802f5d7429",
+      "target_type": "Dojo Challenger (Character)",
+      "source_move": "Pummel"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-21T15:07:48.9258862Z",
+    "data": {
+      "move_name": "Pummel",
+      "sessionId": "53d5b0a7-6694-4892-b1b0-84802f5d7429",
+      "user_type": "Player (Character)",
+      "attack_result": "hit",
+      "total_damage": 3,
+      "target_type": "Dojo Challenger (Character)"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-21T15:07:53.9313997Z",
+    "data": {
+      "move_name": "Medium Spin Kick",
+      "sessionId": "53d5b0a7-6694-4892-b1b0-84802f5d7429",
+      "user_type": "Dojo Challenger (Character)",
+      "attack_result": "hit",
+      "total_damage": 8,
+      "target_type": "Player (Character)"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-21T15:07:54.9320359Z",
+    "data": {
+      "move_name": "Medium Punch",
+      "sessionId": "53d5b0a7-6694-4892-b1b0-84802f5d7429",
+      "user_type": "Player (Character)",
+      "attack_result": "hit",
+      "total_damage": 3,
+      "target_type": "Dojo Challenger (Character)"
+    }
+  },
+  {
+    "event_type": "game_quit",
+    "timestamp_utc": "2026-06-21T15:08:04.5640987Z",
+    "data": {
+      "sessionId": "53d5b0a7-6694-4892-b1b0-84802f5d7429"
+    }
+  }
+]

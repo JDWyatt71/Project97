@@ -1,0 +1,13 @@
+[
+  {
+    "event_type": "upgrade_chosen",
+    "timestamp_utc": "2026-12-01T18:58:00.6593985Z",
+    "data": {
+      "level": 2,
+      "type": "move_unlock",
+      "value": "Medium Palm Strike",
+      "run_id": null,
+      "sessionId": null
+    }
+  }
+]

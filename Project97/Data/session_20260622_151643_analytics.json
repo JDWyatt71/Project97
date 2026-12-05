@@ -1,0 +1,57 @@
+[
+  {
+    "event_type": "upgrade_chosen",
+    "timestamp_utc": "2026-06-22T15:16:49.2989301Z",
+    "data": {
+      "level": 1,
+      "type": "move_unlock",
+      "value": "Block",
+      "run_id": "e0bd3cb6-968d-418f-800b-c5f84fe2b7f9",
+      "sessionId": "05fc2753-0eef-4e08-8f32-a6bcef75c397"
+    }
+  },
+  {
+    "event_type": "fight_start",
+    "timestamp_utc": "2026-06-22T15:16:49.3030131Z",
+    "data": {
+      "fight_id": "2bd0ead5-f388-4f66-b545-0ab530a8f450",
+      "stage_id": "2bd0ead5-f388-4f66-b545-0ab530a8f450",
+      "start_time": 6.54268,
+      "sessionId": "05fc2753-0eef-4e08-8f32-a6bcef75c397"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-22T15:16:53.6715515Z",
+    "data": {
+      "move_name": "Medium Punch",
+      "sessionId": "05fc2753-0eef-4e08-8f32-a6bcef75c397",
+      "user_type": "Player (Character)",
+      "attack_result": "hit",
+      "total_damage": 3,
+      "target_type": "Dojo Challenger (Character)"
+    }
+  },
+  {
+    "event_type": "status_applied",
+    "timestamp_utc": "2026-06-22T15:16:54.6777204Z",
+    "data": {
+      "status_name": "Blindness",
+      "sessionId": "05fc2753-0eef-4e08-8f32-a6bcef75c397",
+      "target_type": "Player (Character)",
+      "source_move": "High Punch"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-22T15:16:54.6792601Z",
+    "data": {
+      "move_name": "High Punch",
+      "sessionId": "05fc2753-0eef-4e08-8f32-a6bcef75c397",
+      "user_type": "Dojo Challenger (Character)",
+      "attack_result": "hit",
+      "total_damage": 4,
+      "target_type": "Player (Character)"
+    }
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "event_type": "upgrade_chosen",
+    "timestamp_utc": "2026-12-01T19:04:07.7320528Z",
+    "data": {
+      "level": 2,
+      "type": "move_unlock",
+      "value": "Underpunch",
+      "run_id": null,
+      "sessionId": null
+    }
+  },
+  {
+    "event_type": "game_quit",
+    "timestamp_utc": "2026-12-01T19:09:53.5652553Z",
+    "data": {
+      "sessionId": null
+    }
+  }
+]

@@ -160,15 +160,16 @@ public class SelectMoveUI : MonoBehaviour
     }
 
     private bool GetMultipleTypesSelected(List<MoveSO> selectedMoves, MoveSO newMove = null)
-    {
-        if (selectedMoves.Count < 2) return false;
-
+    { 
         //Adds new move if check is done before it is added to the selected moves list
         List<MoveSO> selectedMovesCopy = new List<MoveSO>(selectedMoves);
         if (newMove != null) selectedMovesCopy.Add(newMove);
 
         //Excludes defensive moves as these are not considered for combo
         List<AttackSO> selectedASOs = selectedMovesCopy.OfType<AttackSO>().ToList();
+
+        if (selectedASOs.Count < 2) return false;
+
         MoveType firstType = selectedASOs.First().moveType;
 
         //there is more than one type of attack move selected

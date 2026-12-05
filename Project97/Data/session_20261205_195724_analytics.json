@@ -1,0 +1,68 @@
+[
+  {
+    "event_type": "upgrade_chosen",
+    "timestamp_utc": "2026-12-05T19:57:26.7468512Z",
+    "data": {
+      "level": 1,
+      "type": "move_unlock",
+      "value": "Foot Shuffle",
+      "run_id": "bbff79d0-4fb7-40e5-b7c0-4e978750f82a",
+      "sessionId": "084dd871-c0b1-43ec-aa2c-5f458d5d0c5f"
+    }
+  },
+  {
+    "event_type": "fight_start",
+    "timestamp_utc": "2026-12-05T19:57:26.7508962Z",
+    "data": {
+      "fight_id": "32ca7e79-8e77-4e39-89c3-6ce3140ff0ef",
+      "stage_id": "32ca7e79-8e77-4e39-89c3-6ce3140ff0ef",
+      "start_time": 2.602478,
+      "sessionId": "084dd871-c0b1-43ec-aa2c-5f458d5d0c5f"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-12-05T19:57:30.1310353Z",
+    "data": {
+      "move_name": "Medium Punch",
+      "sessionId": "084dd871-c0b1-43ec-aa2c-5f458d5d0c5f",
+      "user_type": "Player (Character)",
+      "attack_result": "hit",
+      "total_damage": 3,
+      "target_type": "Dojo Challenger (Character)"
+    }
+  },
+  {
+    "event_type": "fight_end",
+    "timestamp_utc": "2026-12-05T19:57:31.1335460Z",
+    "data": {
+      "fight_id": "32ca7e79-8e77-4e39-89c3-6ce3140ff0ef",
+      "run_id": "bbff79d0-4fb7-40e5-b7c0-4e978750f82a",
+      "battle_time": 4,
+      "turns": 1,
+      "attack_attempts": 1,
+      "attack_success": 1,
+      "defend_attempts": 0,
+      "defend_success": 0,
+      "hp_left": 150,
+      "player_died": false,
+      "level": 0,
+      "sessionId": "084dd871-c0b1-43ec-aa2c-5f458d5d0c5f"
+    }
+  },
+  {
+    "event_type": "stage_complete",
+    "timestamp_utc": "2026-12-05T19:57:32.1369535Z",
+    "data": {
+      "fight_id": "32ca7e79-8e77-4e39-89c3-6ce3140ff0ef",
+      "sessionId": "084dd871-c0b1-43ec-aa2c-5f458d5d0c5f"
+    }
+  },
+  {
+    "event_type": "game_quit",
+    "timestamp_utc": "2026-12-05T19:57:34.5941599Z",
+    "data": {
+      "sessionId": "084dd871-c0b1-43ec-aa2c-5f458d5d0c5f"
+    }
+  }
+]

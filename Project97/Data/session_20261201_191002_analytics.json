@@ -1,0 +1,23 @@
+[
+  {
+    "event_type": "upgrade_chosen",
+    "timestamp_utc": "2026-12-01T19:10:04.1676398Z",
+    "data": {
+      "level": 2,
+      "type": "move_unlock",
+      "value": "Underpunch",
+      "run_id": null,
+      "sessionId": null
+    }
+  },
+  {
+    "event_type": "fight_start",
+    "timestamp_utc": "2026-12-01T19:10:04.1743568Z",
+    "data": {
+      "fight_id": "a9b49965-d861-4293-a9a1-a90d786a1048",
+      "stage_id": "a9b49965-d861-4293-a9a1-a90d786a1048",
+      "start_time": 1.73355544,
+      "sessionId": null
+    }
+  }
+]

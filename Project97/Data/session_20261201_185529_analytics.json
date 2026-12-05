@@ -1,0 +1,31 @@
+[
+  {
+    "event_type": "upgrade_chosen",
+    "timestamp_utc": "2026-12-01T18:55:34.8426960Z",
+    "data": {
+      "level": 2,
+      "type": "move_unlock",
+      "value": "Low Push Kick",
+      "run_id": null,
+      "sessionId": null
+    }
+  },
+  {
+    "event_type": "upgrade_chosen",
+    "timestamp_utc": "2026-12-01T18:56:02.0237212Z",
+    "data": {
+      "level": 2,
+      "type": "move_unlock",
+      "value": "Low Push Kick",
+      "run_id": null,
+      "sessionId": null
+    }
+  },
+  {
+    "event_type": "game_quit",
+    "timestamp_utc": "2026-12-01T18:56:05.1820000Z",
+    "data": {
+      "sessionId": null
+    }
+  }
+]

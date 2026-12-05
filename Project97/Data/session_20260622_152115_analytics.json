@@ -1,0 +1,69 @@
+[
+  {
+    "event_type": "upgrade_chosen",
+    "timestamp_utc": "2026-06-22T15:21:21.2196007Z",
+    "data": {
+      "level": 1,
+      "type": "move_unlock",
+      "value": "Block",
+      "run_id": "1582e995-aab3-4428-90ee-2d025fa3c037",
+      "sessionId": "5c0e543b-0c64-4c2a-a1f7-1be67776cd98"
+    }
+  },
+  {
+    "event_type": "fight_start",
+    "timestamp_utc": "2026-06-22T15:21:21.2229094Z",
+    "data": {
+      "fight_id": "bf19f479-b321-4d59-af55-513b3268e8d1",
+      "stage_id": "bf19f479-b321-4d59-af55-513b3268e8d1",
+      "start_time": 9.67371,
+      "sessionId": "5c0e543b-0c64-4c2a-a1f7-1be67776cd98"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-22T15:21:23.6830464Z",
+    "data": {
+      "move_name": "Low Push Kick",
+      "sessionId": "5c0e543b-0c64-4c2a-a1f7-1be67776cd98",
+      "user_type": "Player (Character)",
+      "attack_result": "hit",
+      "total_damage": 5,
+      "target_type": "Dojo Challenger (Character)"
+    }
+  },
+  {
+    "event_type": "status_applied",
+    "timestamp_utc": "2026-06-22T15:21:24.6878109Z",
+    "data": {
+      "status_name": "Blindness",
+      "sessionId": "5c0e543b-0c64-4c2a-a1f7-1be67776cd98",
+      "target_type": "Player (Character)",
+      "source_move": "High Punch"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-22T15:21:24.6878109Z",
+    "data": {
+      "move_name": "High Punch",
+      "sessionId": "5c0e543b-0c64-4c2a-a1f7-1be67776cd98",
+      "user_type": "Dojo Challenger (Character)",
+      "attack_result": "hit",
+      "total_damage": 3,
+      "target_type": "Player (Character)"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-22T15:21:25.6930459Z",
+    "data": {
+      "move_name": "Medium Punch",
+      "sessionId": "5c0e543b-0c64-4c2a-a1f7-1be67776cd98",
+      "user_type": "Dojo Challenger (Character)",
+      "attack_result": "hit",
+      "total_damage": 3,
+      "target_type": "Player (Character)"
+    }
+  }
+]

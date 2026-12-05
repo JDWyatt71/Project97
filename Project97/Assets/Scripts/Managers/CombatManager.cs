@@ -18,9 +18,9 @@ public class CombatManager
     public List<(string, int)> enemyStatusLog = new List<(string, int)> ();
     public bool noDefend = false;
     public void PerformMovePair(AttackSO a, DefendSO d, Character attacker, 
-        Character target, string turnName, bool player)
+        Character target, string turnName, bool playerMove)
     {
-        AttackResult status = PerformAttack(attacker, target, player, a, d);
+        AttackResult status = PerformAttack(attacker, target, playerMove, a, d);
         string strStatus = status.ToString();
         d ??= AssetsDatabase.I?.defaultDefendSO;
 
@@ -63,7 +63,7 @@ public class CombatManager
     /// <param name="attackSO"></param>
     /// <param name="defendSO"></param>
     /// <returns></returns>
-    private AttackResult PerformAttack(Character attacker, Character target, bool player, AttackSO attackSO, DefendSO defendSO = null)
+    private AttackResult PerformAttack(Character attacker, Character target, bool playerMove, AttackSO attackSO, DefendSO defendSO = null)
     {
         string moveName = attackSO.name;
         analytics.RegisterAttackAttempt();
@@ -77,7 +77,7 @@ public class CombatManager
 
         int basedam = GetDamage(attackSO.damage);
         float initialDamage = CalculateInitialDamage(basedam, attacker.attack);
-        int totalDamage = TotalDam(initialDamage, 1, player);
+        int totalDamage = TotalDam(initialDamage, 1, playerMove);
 
         if (attackSO.onlyUsableOnProne)
         {
@@ -90,7 +90,7 @@ public class CombatManager
             else
             {
                 //Prone-only attack used on prone target is a guaranteed hit
-                ApplyAttackDamageAndEffects(target, attacker.attack, attackSO, totalDamage, player);
+                ApplyAttackDamageAndEffects(target, attacker.attack, attackSO, totalDamage, playerMove);
                 GameEvents.RaiseMoveUsed(moveName, GameManager.I.CurrentSessionId, attacker.ToString(), AttackResult.hit.ToString(), totalDamage, target.ToString());
                 return AttackResult.hit;
             }
@@ -102,7 +102,7 @@ public class CombatManager
 
         if (heightsMatch && !bypassGuard) { //Guarded
             //Apply block damage reduction
-            totalDamage = TotalDam(initialDamage, 1 - defendSO.damageReductionMultiplier, player);
+            totalDamage = TotalDam(initialDamage, 1 - defendSO.damageReductionMultiplier, playerMove);
             guarded = true;            
         }
 
@@ -119,8 +119,8 @@ public class CombatManager
                 if (defendSO.duck)
                 {
                     //Ducked successfully 
-                    int counterDamage = TotalDam(initialDamage, 1, player);
-                    ApplyAttackDamageAndEffects(attacker, target.attack, attackSO, counterDamage, player);
+                    int counterDamage = TotalDam(initialDamage, 1, playerMove);
+                    ApplyAttackDamageAndEffects(attacker, target.attack, attackSO, counterDamage, playerMove);
 
                     analytics.RegisterDefendSuccess();
 
@@ -138,8 +138,8 @@ public class CombatManager
         //Is deflected/countered? (prioritised over block if same height chosen)
         if (defendSO.deflect && heightsMatch && !attackSO.unblockable)
         {
-            int counterDamage = TotalDam(initialDamage, 1, player);
-            ApplyAttackDamageAndEffects(attacker, target.attack, attackSO, counterDamage, player);
+            int counterDamage = TotalDam(initialDamage, 1, playerMove);
+            ApplyAttackDamageAndEffects(attacker, target.attack, attackSO, counterDamage, playerMove);
 
             analytics.RegisterDefendSuccess();
             GameEvents.RaiseMoveUsed(moveName, GameManager.I.CurrentSessionId, attacker.ToString(), AttackResult.deflected.ToString(), counterDamage, target.ToString());
@@ -154,7 +154,7 @@ public class CombatManager
         }
         else //Not deflected, hit - is it guardedHit or standard hit
         {
-            ApplyAttackDamageAndEffects(target, attacker.attack, attackSO, totalDamage, player);
+            ApplyAttackDamageAndEffects(target, attacker.attack, attackSO, totalDamage, playerMove);
 
             analytics.RegisterAttackSuccess();
             if (guarded)
@@ -169,7 +169,7 @@ public class CombatManager
         }
     }
 
-    private void ApplyAttackDamageAndEffects(Character target, float binderAttack, AttackSO attackSO, int totalDamage, bool player)
+    private void ApplyAttackDamageAndEffects(Character target, float binderAttack, AttackSO attackSO, int totalDamage, bool playerMove)
     {
         if (attackSO.height == target.TryGetEffect(Effect.BrokenBones)?.height) //If has broken bones at same height as attack
         {
@@ -178,7 +178,7 @@ public class CombatManager
         target.healthSystem.TakeDamage(totalDamage);
         CombatEvents.RaiseDamageDealt(totalDamage, target);
 
-        ApplyEffects(target, binderAttack, attackSO, attackSO.height, player);
+        ApplyEffects(target, binderAttack, attackSO, attackSO.height, playerMove);
     }
 
     private bool HeightsMatch(AttackSO attackSO, DefendSO defendSO)
@@ -187,8 +187,10 @@ public class CombatManager
     }
     #region Effects
 
-    private void ApplyEffects(Character character, float binderAttack, AttackSO attackSO, Scale moveHeight, bool player)
+    private void ApplyEffects(Character character, float binderAttack, AttackSO attackSO, Scale moveHeight, bool playerMove)
     {
+        character.AddStun(attackSO.stun);
+
         foreach(EffectChance eC in attackSO.effects)
         {
 
@@ -198,8 +200,8 @@ public class CombatManager
                 if (Enum.Equals(eC.effect, Effect.Bind))
                 {
                     Debug.Log("Bind case");
-                    if (player) playerStatusLog.AddRange(character.DoBind(binderAttack));
-                    else enemyStatusLog.AddRange(character.DoBind(binderAttack));
+                    if (playerMove) enemyStatusLog.AddRange(character.DoBind(binderAttack));
+                    else playerStatusLog.AddRange(character.DoBind(binderAttack));
                 }
                 else
                 {
@@ -216,6 +218,27 @@ public class CombatManager
     private float GetEffectChance(Scale chance)
     {
         return chances[(int)chance]; //Only works as Scale is ordered.
+    }
+
+    public IEnumerator PrintEffects(Character character, bool playerMove)
+    {
+        Debug.Log("Print effects");
+        foreach (var statusinfo in enemyStatusLog) { Debug.Log($"player statuslog: {statusinfo.Item1}");}
+        foreach (var statusinfo in playerStatusLog) { Debug.Log($"player statuslog: {statusinfo.Item1}");}
+        List<(string, int)> statusLog = playerMove ? enemyStatusLog : playerStatusLog;
+        foreach (var statusinfo in statusLog) { Debug.Log($"statuslog: {statusinfo.Item1} playermove: {playerMove}"); }
+        foreach ((string message, int damage) statusinfo in statusLog)
+        {
+            CombatEvents.RaiseLogUpdate(statusinfo.message);
+            if (statusinfo.damage > 0)
+            {
+                character.healthSystem.TakeDamage(statusinfo.damage);
+                CombatEvents.RaiseDamageDealt(statusinfo.damage, character);
+            }
+
+            yield return new WaitForSeconds(GameManager.I.moveDelay);
+        }
+        statusLog.Clear();
     }
     #endregion
     #region Move Accuracy
@@ -255,7 +278,7 @@ public class CombatManager
         return basedam * attackMultiplier;
     }
     //(where grdred is 1 or 0.6 or 0)
-    private int TotalDam(float initdam, float multiplier, bool player)
+    private int TotalDam(float initdam, float multiplier, bool playerMove)
     {
         float rand = UnityEngine.Random.Range( -0.15f*initdam, 0.15f*initdam );
         float noDefendMultiplier = (noDefend) ? 1.2f : 1f;

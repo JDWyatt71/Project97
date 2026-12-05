@@ -1,0 +1,34 @@
+Bugs:
+-Wind(?) Shows 2 AP but acts as 6
+-Bind kill still crashes game
+-Stun message doesn't print if no attacking moves are used
+
+Design:
+Statuses
+
+Currently:
+-Added to character and displayed immediately after the move is used
+
+-Takes impact at start of next turn
+
+-This means the duration of the effect in practice is 1 turn shorter than intended 
+
+-Some built in excptions exist like bind and bleed, but programmatically this is messy
+as they are handled on an individual basis
+
+-The way status effects are applied is a bit weird too, the effects are re-applied every turn for every effect. 
+If we use the bonus variables we should only have to have one call when statuses are applied,
+then we can apply the effects all at once at the start of the next turn or when the status is applied
+
+Desired:
+-Most statuses should take effect immediately 
+and as such can affect actions for the turn they are applied, 
+e.g. blind reduces accuracy making next opponents move more likely to miss
+
+-However some statuses should take effect at the start of the next turn-stun, bleed, wind
+
+-These cases will each have a dedicated subroutine to handle both instead of one routine and 
+multiple individual exceptions
+
+
+

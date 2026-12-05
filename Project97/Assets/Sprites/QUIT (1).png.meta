@@ -43,7 +43,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -109,12 +109,12 @@ TextureImporter:
       name: QUIT (1)_0
       rect:
         serializedVersion: 2
-        x: 55
-        y: 519
-        width: 298
-        height: 162
+        x: 164
+        y: 552
+        width: 463
+        height: 152
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -131,12 +131,12 @@ TextureImporter:
       name: QUIT (1)_1
       rect:
         serializedVersion: 2
-        x: 455
-        y: 519
-        width: 298
-        height: 162
+        x: 161
+        y: 323
+        width: 463
+        height: 152
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -153,12 +153,12 @@ TextureImporter:
       name: QUIT (1)_2
       rect:
         serializedVersion: 2
-        x: 55
-        y: 119
-        width: 298
-        height: 162
+        x: 161
+        y: 49
+        width: 463
+        height: 152
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -175,7 +175,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: dabcc8b51cedec74db0a3c1b96f3d11b
     internalID: 0
     vertices: []
     indices: 

@@ -2,9 +2,13 @@ using UnityEngine;
 using System.Collections.Generic;
 using System;
 using System.Text.RegularExpressions;
+using UnityEngine.Rendering;
+using Assets.Scripts.Components;
 
 public class Inventory : MonoBehaviour
 {
+    //SerializedDictionary<ItemSO, int>
+    [SerializeField]
     private Dictionary<ItemSO, int> inventory = new Dictionary<ItemSO, int>();
     public Dictionary<ItemSO, int> GetInventory()
     {
@@ -51,6 +55,15 @@ public class Inventory : MonoBehaviour
         }
 
        
+    }
+    public void LoadFromSave(SaveObject saveObject)
+    {
+        inventory = new Dictionary<ItemSO, int>();
+        for (int i=0; i < saveObject.inventoryItems.Count; i++) {
+            ItemSO item = Resources.Load<ItemSO>(saveObject.inventoryItems[i]);
+            Debug.Log($"i={i}, item={item.name}, qty={saveObject.inventoryQties[i]}");
+            inventory[item] = saveObject.inventoryQties[i];
+        }
     }
     public void SetItem(ItemSO item, int amount)
     {

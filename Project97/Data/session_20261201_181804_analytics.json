@@ -1,0 +1,92 @@
+[
+  {
+    "event_type": "upgrade_chosen",
+    "timestamp_utc": "2026-12-01T18:18:08.2285578Z",
+    "data": {
+      "level": 1,
+      "type": "move_unlock",
+      "value": "Guard",
+      "run_id": "33be30e8-6d74-4927-b749-395406ff3191",
+      "sessionId": "4546519b-e81c-4385-9147-e4d27dec3f10"
+    }
+  },
+  {
+    "event_type": "fight_start",
+    "timestamp_utc": "2026-12-01T18:18:08.2326178Z",
+    "data": {
+      "fight_id": "811cf4dd-b79c-4a37-a46e-cebeeb9de44a",
+      "stage_id": "811cf4dd-b79c-4a37-a46e-cebeeb9de44a",
+      "start_time": 5.331808,
+      "sessionId": "4546519b-e81c-4385-9147-e4d27dec3f10"
+    }
+  },
+  {
+    "event_type": "status_applied",
+    "timestamp_utc": "2026-12-01T18:18:11.6795134Z",
+    "data": {
+      "status_name": "Slow",
+      "sessionId": "4546519b-e81c-4385-9147-e4d27dec3f10",
+      "target_type": "Dojo Challenger (Character)",
+      "source_move": "Low Spin Kick"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-12-01T18:18:11.6795134Z",
+    "data": {
+      "move_name": "Low Spin Kick",
+      "sessionId": "4546519b-e81c-4385-9147-e4d27dec3f10",
+      "user_type": "Player (Character)",
+      "attack_result": "hit",
+      "total_damage": 6,
+      "target_type": "Dojo Challenger (Character)"
+    }
+  },
+  {
+    "event_type": "fight_end",
+    "timestamp_utc": "2026-12-01T18:18:12.6790332Z",
+    "data": {
+      "fight_id": "811cf4dd-b79c-4a37-a46e-cebeeb9de44a",
+      "run_id": "33be30e8-6d74-4927-b749-395406ff3191",
+      "battle_time": 4,
+      "turns": 1,
+      "attack_attempts": 1,
+      "attack_success": 1,
+      "defend_attempts": 0,
+      "defend_success": 0,
+      "hp_left": 150,
+      "player_died": false,
+      "level": 0,
+      "sessionId": "4546519b-e81c-4385-9147-e4d27dec3f10"
+    }
+  },
+  {
+    "event_type": "stage_complete",
+    "timestamp_utc": "2026-12-01T18:18:12.6860635Z",
+    "data": {
+      "fight_id": "811cf4dd-b79c-4a37-a46e-cebeeb9de44a",
+      "sessionId": "4546519b-e81c-4385-9147-e4d27dec3f10"
+    }
+  },
+  {
+    "event_type": "upgrade_chosen",
+    "timestamp_utc": "2026-12-01T18:18:19.6393701Z",
+    "data": {
+      "level": 2,
+      "type": "move_unlock",
+      "value": "High Spin Kick",
+      "run_id": "33be30e8-6d74-4927-b749-395406ff3191",
+      "sessionId": "4546519b-e81c-4385-9147-e4d27dec3f10"
+    }
+  },
+  {
+    "event_type": "fight_start",
+    "timestamp_utc": "2026-12-01T18:18:19.6410102Z",
+    "data": {
+      "fight_id": "89d044a9-cbe4-4b4f-bb0c-5c21ca3d379a",
+      "stage_id": "89d044a9-cbe4-4b4f-bb0c-5c21ca3d379a",
+      "start_time": 16.742939,
+      "sessionId": "4546519b-e81c-4385-9147-e4d27dec3f10"
+    }
+  }
+]

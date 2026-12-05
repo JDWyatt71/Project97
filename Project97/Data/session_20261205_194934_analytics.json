@@ -1,0 +1,61 @@
+[
+  {
+    "event_type": "upgrade_chosen",
+    "timestamp_utc": "2026-12-05T19:49:36.9244731Z",
+    "data": {
+      "level": 1,
+      "type": "move_unlock",
+      "value": "Block",
+      "run_id": "3c2801e0-7c63-4cd1-9ced-dc66b023189d",
+      "sessionId": "741c9db4-a81b-4b24-be7b-3d87ecbc1c6a"
+    }
+  },
+  {
+    "event_type": "fight_start",
+    "timestamp_utc": "2026-12-05T19:49:36.9269779Z",
+    "data": {
+      "fight_id": "c1806dcb-7f97-45da-a029-b4b2b888cbdc",
+      "stage_id": "c1806dcb-7f97-45da-a029-b4b2b888cbdc",
+      "start_time": 3.785806,
+      "sessionId": "741c9db4-a81b-4b24-be7b-3d87ecbc1c6a"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-12-05T19:49:41.7667797Z",
+    "data": {
+      "move_name": "Medium Punch",
+      "sessionId": "741c9db4-a81b-4b24-be7b-3d87ecbc1c6a",
+      "user_type": "Player (Character)",
+      "attack_result": "hit",
+      "total_damage": 3,
+      "target_type": "Dojo Challenger (Character)"
+    }
+  },
+  {
+    "event_type": "fight_end",
+    "timestamp_utc": "2026-12-05T19:49:42.7699319Z",
+    "data": {
+      "fight_id": "c1806dcb-7f97-45da-a029-b4b2b888cbdc",
+      "run_id": "3c2801e0-7c63-4cd1-9ced-dc66b023189d",
+      "battle_time": 6,
+      "turns": 1,
+      "attack_attempts": 1,
+      "attack_success": 1,
+      "defend_attempts": 0,
+      "defend_success": 0,
+      "hp_left": 150,
+      "player_died": false,
+      "level": 0,
+      "sessionId": "741c9db4-a81b-4b24-be7b-3d87ecbc1c6a"
+    }
+  },
+  {
+    "event_type": "stage_complete",
+    "timestamp_utc": "2026-12-05T19:49:43.7749756Z",
+    "data": {
+      "fight_id": "c1806dcb-7f97-45da-a029-b4b2b888cbdc",
+      "sessionId": "741c9db4-a81b-4b24-be7b-3d87ecbc1c6a"
+    }
+  }
+]

@@ -2,9 +2,19 @@ using System.Collections.Generic;
 using UnityEngine;
 using System;
 using System.Linq;
+using Unity.VisualScripting;
 public static class UC //Utils Class
 {
     private static Difficulty difficulty;
+    private static bool load;
+    public static bool LoadGame()
+    {
+        return load;
+    }
+    public static void SetLoadStatus(bool loadStatus)
+    {
+        load = loadStatus;
+    }
     public static Difficulty GetDifficulty()
     {
         return difficulty;
@@ -47,5 +57,26 @@ public static class UC //Utils Class
         }
         Debug.Log($"Weighted random failed! Total Probability: {cumulative}, Rand Value: {rand}");
         return dict.Keys.Last();
+    }
+
+    public static string CreateScriptableObjectPath(ScriptableObject SO)
+    {
+        if (SO is AttackSO)
+        {
+            return $"SOs/AttackSO/{SO.name}";
+        }
+        if (SO is DefendSO)
+        {
+            return $"SOs/DefendSO/{SO.name}";
+        }
+        if (SO is ItemSO)
+        {
+            return $"SOs/ItemSO/{SO.name}";
+        }
+        if (SO is UpgradesSO)
+        {
+            return $"SOs/UpgradesSO/{SO.name}";
+        }
+        return "";
     }
 }

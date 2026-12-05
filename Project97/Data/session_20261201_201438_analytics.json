@@ -1,0 +1,98 @@
+[
+  {
+    "event_type": "upgrade_chosen",
+    "timestamp_utc": "2026-12-01T20:14:43.1212989Z",
+    "data": {
+      "level": 2,
+      "type": "move_unlock",
+      "value": "Medium Palm Strike",
+      "run_id": null,
+      "sessionId": null
+    }
+  },
+  {
+    "event_type": "fight_start",
+    "timestamp_utc": "2026-12-01T20:14:43.1270785Z",
+    "data": {
+      "fight_id": "6abf9a51-df14-451e-bedb-38e9cd02e891",
+      "stage_id": "6abf9a51-df14-451e-bedb-38e9cd02e891",
+      "start_time": 5.016409,
+      "sessionId": null
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-12-01T20:14:50.3083868Z",
+    "data": {
+      "move_name": "Medium Punch",
+      "sessionId": null,
+      "user_type": "GM&TM (Character)",
+      "attack_result": "hit",
+      "total_damage": 4,
+      "target_type": "Comeback Fighter (Character)"
+    }
+  },
+  {
+    "event_type": "status_applied",
+    "timestamp_utc": "2026-12-01T20:14:51.3132812Z",
+    "data": {
+      "status_name": "Slow",
+      "sessionId": null,
+      "target_type": "GM&TM (Character)",
+      "source_move": "Low Push Kick"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-12-01T20:14:51.3132812Z",
+    "data": {
+      "move_name": "Low Push Kick",
+      "sessionId": null,
+      "user_type": "Comeback Fighter (Character)",
+      "attack_result": "hit",
+      "total_damage": 9,
+      "target_type": "GM&TM (Character)"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-12-01T20:14:52.3134531Z",
+    "data": {
+      "move_name": "Low Spin Kick",
+      "sessionId": null,
+      "user_type": "GM&TM (Character)",
+      "attack_result": "hit",
+      "total_damage": 9,
+      "target_type": "Comeback Fighter (Character)"
+    }
+  },
+  {
+    "event_type": "status_applied",
+    "timestamp_utc": "2026-12-01T20:14:53.3234072Z",
+    "data": {
+      "status_name": "BrokenBones",
+      "sessionId": null,
+      "target_type": "GM&TM (Character)",
+      "source_move": "Crosscut"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-12-01T20:14:53.3234072Z",
+    "data": {
+      "move_name": "Crosscut",
+      "sessionId": null,
+      "user_type": "Comeback Fighter (Character)",
+      "attack_result": "hit",
+      "total_damage": 13,
+      "target_type": "GM&TM (Character)"
+    }
+  },
+  {
+    "event_type": "game_quit",
+    "timestamp_utc": "2026-12-01T20:15:03.3324474Z",
+    "data": {
+      "sessionId": null
+    }
+  }
+]

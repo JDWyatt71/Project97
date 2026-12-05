@@ -1,3 +1,4 @@
+using Assets.Scripts.Components;
 using System;
 using UnityEngine;
 
@@ -22,6 +23,11 @@ public class HealthSystem : MonoBehaviour
     {
         maxHealth = amount;
         currentHealth = amount;
+    }
+    public void Setup(HealthSave healthSave)
+    {
+        maxHealth = healthSave.maxHealth;
+        currentHealth = healthSave.currentHealth;
     }
     private int currentHealth;
     public int GetHealth()

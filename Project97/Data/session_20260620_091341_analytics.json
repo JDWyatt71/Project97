@@ -1,0 +1,39 @@
+[
+  {
+    "event_type": "upgrade_chosen",
+    "timestamp_utc": "2026-06-20T09:13:46.5290471Z",
+    "data": null
+  },
+  {
+    "event_type": "fight_start",
+    "timestamp_utc": "2026-06-20T09:13:46.5326620Z",
+    "data": null
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-20T09:13:51.4850370Z",
+    "data": null
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-20T09:13:52.4857606Z",
+    "data": null
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-20T09:13:53.4860043Z",
+    "data": null
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-20T09:13:54.4871106Z",
+    "data": null
+  },
+  {
+    "event_type": "game_quit",
+    "timestamp_utc": "2026-06-20T09:14:37.3781451Z",
+    "data": {
+      "sessionId": "32c5de34-2504-4ebe-b90f-844f9a30985a"
+    }
+  }
+]

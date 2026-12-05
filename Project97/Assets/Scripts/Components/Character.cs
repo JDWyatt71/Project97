@@ -1,3 +1,5 @@
+using Assets.Scripts.Components;
+using Newtonsoft.Json;
 using NUnit.Framework.Internal;
 using System;
 using System.Collections;
@@ -10,6 +12,9 @@ using static UnityEngine.GraphicsBuffer;
 public class Character : MonoBehaviour
 {
     public HealthSystem healthSystem {private set; get;}
+    private int stunGauge;
+    private int maxStunGauge;
+
     private List<AttackSO> aMoves; //Attack moves pool
     public List<AttackSO> GetAMoves()
     {
@@ -91,6 +96,22 @@ public class Character : MonoBehaviour
     {
         return attack;
     }
+    public int GetBaseAttack()
+    {
+        return baseAttack;
+    }
+    public float GetBaseAccuracy()
+    {
+        return baseAccuracy;
+    }
+    public float GetBaseEvasion()
+    {
+        return baseEvasion;
+    }
+    public int GetBaseActionPoints()
+    {
+        return baseActionPoints;
+    }
     public CharacterSO cSO {private set; get;}
     public int restAction {private set; get;}
 
@@ -121,6 +142,42 @@ public class Character : MonoBehaviour
         baseAccuracy = characterSO.accuracy;
         baseEvasion = characterSO.evasion;
         baseActionPoints = characterSO.actionPoints;
+        stunGauge = characterSO.stunGauge;
+        maxStunGauge = characterSO.stunGauge;
+        //ResetBonusStats();
+
+        ResetCurrentStats();
+        ResetRestActions();
+
+        gameObject.AddComponent<EffectsUI>().Setup(this, effectsContainerTransform);
+    }
+    public void LoadFromSave(CharacterSave characterSave, Transform effectsContainerTransform = default)
+    {
+        healthSystem = GetComponent<HealthSystem>();
+        healthSystem.Setup(characterSave.healthSave);
+        aMoves = new List<AttackSO>();
+        dMoves = new List<DefendSO>();
+        foreach (string path in characterSave.aMoves)
+        {
+            //Debug.Log(path);
+            AttackSO aSO = (AttackSO) Resources.Load(path);
+            AddAMoves(aSO);
+        }
+        foreach (string path in characterSave.dMoves)
+        {
+            DefendSO dSO = (DefendSO) Resources.Load(path);
+            AddDMoves(dSO);
+        }
+
+        foreach (AttackSO attackSO in aMoves) { Debug.Log(attackSO.name); }
+        SetupMoves(aMoves, dMoves, false);
+        //inventory.SetupInventory(Difficulty difficulty);
+        baseAttack = characterSave.attack;
+        baseAccuracy = characterSave.accuracy;
+        baseEvasion = characterSave.evasion;
+        baseActionPoints = characterSave.actionPoints;
+        stunGauge = characterSave.maxStunGauge;
+        maxStunGauge = characterSave.maxStunGauge;
         //ResetBonusStats();
 
         ResetCurrentStats();
@@ -176,6 +233,7 @@ public class Character : MonoBehaviour
     }
     public void AddEffect(Effect effect, Scale height)
     {
+        Debug.Log($"effect: {effect} {(int)effect}");
         effects[effect] = new EffectData(EffectDefaults.Durations[effect], AssetsDatabase.I.effectsSprites[(int)effect], height);
         OnEffectsChanged?.Invoke(effects);
     }
@@ -258,6 +316,13 @@ public class Character : MonoBehaviour
 
                 break;
 
+
+            case Effect.Stun:
+                TrySetActionPoints(1);
+                evasion -= 0.7f * baseEvasion;
+                //this will probably cause issues
+                break;
+
             default:
                 Debug.LogError($"{effect} not defined");
                 break;
@@ -265,7 +330,7 @@ public class Character : MonoBehaviour
     }
     public List<(string, int)> DoBind(float binderAttack)
     {
-        List<(string, int)> bindlog= new List<(string, int)>();
+        List<(string, int)> bindlog = new List<(string, int)>();
         float bindDPercentage=0.03f;
         Debug.Log("bind case");
         for (int i = 0; i < 4; i++)
@@ -284,14 +349,49 @@ public class Character : MonoBehaviour
             }
             int bindDamage = Mathf.CeilToInt(bindDPercentage * healthSystem.GetMaxHealth());
             Debug.Log("bindDamage: " + bindDamage);
-            //healthSystem.TakeDamage(bindDamage);
             bindDPercentage += 0.03f;
             if (healthSystem.GetHealth() <= 0) break;
-            //CombatEvents.RaiseLogUpdate($"{this.name} is grappled");
-            //CombatEvents.RaiseDamageDealt(bindDamage, this);
             bindlog.Add(($"{this.name} is grappled", bindDamage));
         }
         return bindlog;
     }
+    #region Stun
+    public int GetStunGauge()
+    {
+        return maxStunGauge;
+    }
+    public void AddStun(int amount)
+    {
+        stunGauge -= amount;
+    }
+
+    public void ResetStun()
+    {
+        stunGauge = maxStunGauge;
+    }
+
+    public void HealStun()
+    {
+        stunGauge = Math.Min(stunGauge+=5, maxStunGauge);
+    }
+
+    public bool CheckStun()
+    {
+        if (stunGauge <= 0)
+        {
+            AddEffect(Effect.Stun, Scale.None);
+            ResetStun();
+            return true;
+        }
+        return false;
+    }
+
+    public void ChangeStunGauge(int amount)
+    {
+        maxStunGauge += amount;
+        ResetStun();
+    }
+    #endregion
+
     #endregion
 }

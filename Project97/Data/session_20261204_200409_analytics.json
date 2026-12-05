@@ -1,0 +1,147 @@
+[
+  {
+    "event_type": "upgrade_chosen",
+    "timestamp_utc": "2026-12-04T20:04:12.7539686Z",
+    "data": {
+      "level": 1,
+      "type": "move_unlock",
+      "value": "Block",
+      "run_id": "bec4dc3a-e974-4081-a74a-745fcffc81d3",
+      "sessionId": "d238c07c-82cf-40af-b14b-b31749324a2c"
+    }
+  },
+  {
+    "event_type": "fight_start",
+    "timestamp_utc": "2026-12-04T20:04:12.7575313Z",
+    "data": {
+      "fight_id": "4c9926f3-720a-47af-9d9f-2ed52959cbad",
+      "stage_id": "4c9926f3-720a-47af-9d9f-2ed52959cbad",
+      "start_time": 4.677567,
+      "sessionId": "d238c07c-82cf-40af-b14b-b31749324a2c"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-12-04T20:04:15.6924991Z",
+    "data": {
+      "move_name": "Medium Punch",
+      "sessionId": "d238c07c-82cf-40af-b14b-b31749324a2c",
+      "user_type": "Player (Character)",
+      "attack_result": "dodged",
+      "total_damage": 0,
+      "target_type": "Dojo Challenger (Character)"
+    }
+  },
+  {
+    "event_type": "status_applied",
+    "timestamp_utc": "2026-12-04T20:04:16.6966250Z",
+    "data": {
+      "status_name": "Bind",
+      "sessionId": "d238c07c-82cf-40af-b14b-b31749324a2c",
+      "target_type": "Player (Character)",
+      "source_move": "Pummel"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-12-04T20:04:16.6966250Z",
+    "data": {
+      "move_name": "Pummel",
+      "sessionId": "d238c07c-82cf-40af-b14b-b31749324a2c",
+      "user_type": "Dojo Challenger (Character)",
+      "attack_result": "hit",
+      "total_damage": 4,
+      "target_type": "Player (Character)"
+    }
+  },
+  {
+    "event_type": "status_applied",
+    "timestamp_utc": "2026-12-04T20:04:21.7043177Z",
+    "data": {
+      "status_name": "Slow",
+      "sessionId": "d238c07c-82cf-40af-b14b-b31749324a2c",
+      "target_type": "Dojo Challenger (Character)",
+      "source_move": "Low Spin Kick"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-12-04T20:04:21.7043177Z",
+    "data": {
+      "move_name": "Low Spin Kick",
+      "sessionId": "d238c07c-82cf-40af-b14b-b31749324a2c",
+      "user_type": "Player (Character)",
+      "attack_result": "hit",
+      "total_damage": 7,
+      "target_type": "Dojo Challenger (Character)"
+    }
+  },
+  {
+    "event_type": "fight_end",
+    "timestamp_utc": "2026-12-04T20:04:22.7208396Z",
+    "data": {
+      "fight_id": "4c9926f3-720a-47af-9d9f-2ed52959cbad",
+      "run_id": "bec4dc3a-e974-4081-a74a-745fcffc81d3",
+      "battle_time": 10,
+      "turns": 1,
+      "attack_attempts": 3,
+      "attack_success": 2,
+      "defend_attempts": 0,
+      "defend_success": 0,
+      "hp_left": 100,
+      "player_died": false,
+      "level": 0,
+      "sessionId": "d238c07c-82cf-40af-b14b-b31749324a2c"
+    }
+  },
+  {
+    "event_type": "stage_complete",
+    "timestamp_utc": "2026-12-04T20:04:22.7355243Z",
+    "data": {
+      "fight_id": "4c9926f3-720a-47af-9d9f-2ed52959cbad",
+      "sessionId": "d238c07c-82cf-40af-b14b-b31749324a2c"
+    }
+  },
+  {
+    "event_type": "upgrade_chosen",
+    "timestamp_utc": "2026-12-04T20:04:44.3981447Z",
+    "data": {
+      "level": 2,
+      "type": "move_unlock",
+      "value": "Medium Palm Strike",
+      "run_id": "bec4dc3a-e974-4081-a74a-745fcffc81d3",
+      "sessionId": "d238c07c-82cf-40af-b14b-b31749324a2c"
+    }
+  },
+  {
+    "event_type": "fight_start",
+    "timestamp_utc": "2026-12-04T20:04:44.4008043Z",
+    "data": {
+      "fight_id": "b4c34312-b012-4086-ab29-53437b29f717",
+      "stage_id": "b4c34312-b012-4086-ab29-53437b29f717",
+      "start_time": 36.3412628,
+      "sessionId": "d238c07c-82cf-40af-b14b-b31749324a2c"
+    }
+  },
+  {
+    "event_type": "upgrade_chosen",
+    "timestamp_utc": "2026-12-04T20:05:04.5042107Z",
+    "data": {
+      "level": 2,
+      "type": "move_unlock",
+      "value": "High Push Kick",
+      "run_id": null,
+      "sessionId": null
+    }
+  },
+  {
+    "event_type": "fight_start",
+    "timestamp_utc": "2026-12-04T20:05:04.5058337Z",
+    "data": {
+      "fight_id": "444ef514-8725-473b-a214-53622e89db15",
+      "stage_id": "444ef514-8725-473b-a214-53622e89db15",
+      "start_time": 55.7754555,
+      "sessionId": null
+    }
+  }
+]

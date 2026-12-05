@@ -1,6 +1,7 @@
+using System;
 using UnityEngine;
 [CreateAssetMenu(menuName = "ScriptableObjects/Defend")]
-
+[Serializable]
 public class DefendSO : MoveSO 
 {
     public float damageReductionMultiplier = 0f; //0f damage reduction is assumed to be a block

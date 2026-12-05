@@ -1,0 +1,71 @@
+[
+  {
+    "event_type": "upgrade_chosen",
+    "timestamp_utc": "2026-12-05T19:46:33.6571038Z",
+    "data": {
+      "level": 1,
+      "type": "move_unlock",
+      "value": "Guard",
+      "run_id": "f4973ebd-dfdf-47a7-94f1-82a0c70ea2cb",
+      "sessionId": "2d4505ac-5921-476b-b52f-be84a5bc83b8"
+    }
+  },
+  {
+    "event_type": "fight_start",
+    "timestamp_utc": "2026-12-05T19:46:33.6586090Z",
+    "data": {
+      "fight_id": "8a8365d9-7061-444e-939b-ca50daaa7ff4",
+      "stage_id": "8a8365d9-7061-444e-939b-ca50daaa7ff4",
+      "start_time": 13.45237,
+      "sessionId": "2d4505ac-5921-476b-b52f-be84a5bc83b8"
+    }
+  },
+  {
+    "event_type": "status_applied",
+    "timestamp_utc": "2026-12-05T19:46:36.7192412Z",
+    "data": {
+      "status_name": "Blindness",
+      "sessionId": "2d4505ac-5921-476b-b52f-be84a5bc83b8",
+      "target_type": "Dojo Challenger (Character)",
+      "source_move": "High Push Kick"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-12-05T19:46:36.7192412Z",
+    "data": {
+      "move_name": "High Push Kick",
+      "sessionId": "2d4505ac-5921-476b-b52f-be84a5bc83b8",
+      "user_type": "Player (Character)",
+      "attack_result": "hit",
+      "total_damage": 5,
+      "target_type": "Dojo Challenger (Character)"
+    }
+  },
+  {
+    "event_type": "fight_end",
+    "timestamp_utc": "2026-12-05T19:46:37.7303142Z",
+    "data": {
+      "fight_id": "8a8365d9-7061-444e-939b-ca50daaa7ff4",
+      "run_id": "f4973ebd-dfdf-47a7-94f1-82a0c70ea2cb",
+      "battle_time": 4,
+      "turns": 1,
+      "attack_attempts": 1,
+      "attack_success": 1,
+      "defend_attempts": 0,
+      "defend_success": 0,
+      "hp_left": 150,
+      "player_died": false,
+      "level": 0,
+      "sessionId": "2d4505ac-5921-476b-b52f-be84a5bc83b8"
+    }
+  },
+  {
+    "event_type": "stage_complete",
+    "timestamp_utc": "2026-12-05T19:46:37.7313284Z",
+    "data": {
+      "fight_id": "8a8365d9-7061-444e-939b-ca50daaa7ff4",
+      "sessionId": "2d4505ac-5921-476b-b52f-be84a5bc83b8"
+    }
+  }
+]

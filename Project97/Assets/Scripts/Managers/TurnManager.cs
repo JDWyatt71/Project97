@@ -1,3 +1,4 @@
+using Assets.Scripts.Components;
 using System;
 using System.Collections;
 using System.Collections.Generic;
@@ -13,6 +14,7 @@ public class TurnManager : MonoBehaviour
 {
     private string fightID;
     private float fightStartTime;
+    private bool checkpoint = false;
     /*private FightResult currentFight;*/
 
     private FightAnalyticsTracker analytics;
@@ -34,8 +36,9 @@ public class TurnManager : MonoBehaviour
     /// Starts a fight with current player character and the given computer character.
     /// </summary>
     /// <param name="cCharacter"></param>
-    public void StartFight(Character cCharacter)
+    public void StartFight(Character cCharacter, bool checkpoint)
     {
+        this.checkpoint = checkpoint;
         this.computerCharacter = cCharacter;
 
         fightID = Guid.NewGuid().ToString();        
@@ -91,9 +94,11 @@ public class TurnManager : MonoBehaviour
     private IEnumerator Turns(Character pCharacter, Character cCharacter)
     {
         running = true;
+        foreach (MoveSO move in pCharacter.GetAllMoves()) { Debug.Log(move.name); }
         movesUIScreen.DisplayMoves(pCharacter.GetAllMoves());
+        Debug.Log("running: " + running);
 
-        while(running){
+        while (running) {
             Debug.Log("Turn start");
             CombatEvents.RaiseTurnStart();
             DoEffects();
@@ -123,6 +128,11 @@ public class TurnManager : MonoBehaviour
         }
         else if (computerCharacter == null)
         {
+            if (checkpoint)
+            {
+                CombatEvents.RaiseLogUpdate("Checkpoint Reached!");
+                yield return new WaitForSeconds(1);
+            }
             RoundComplete?.Invoke(true);
             //telemtry for a player completing a level
             GameEvents.RaiseStageComplete(fightID, GameManager.I.CurrentSessionId);
@@ -136,6 +146,13 @@ public class TurnManager : MonoBehaviour
     {
         computerCharacter.DoEffects();
         playerCharacter.DoEffects();
+        
+    }
+
+    private IEnumerator PrintEffects(Character pCharacter, Character cCharacter)
+    {
+        yield return StartCoroutine(cM.PrintEffects(cCharacter, playerMove: true));
+        yield return StartCoroutine(cM.PrintEffects(pCharacter, playerMove: false));
     }
 
     private IEnumerator Turn(Character pCharacter, Character cCharacter)
@@ -143,6 +160,9 @@ public class TurnManager : MonoBehaviour
         turnsProcessing = false;
         analytics.RegisterTurn();
         //currentFight.Turns++; to keep track of turns.
+
+        int initialPlayerHealth = pCharacter.healthSystem.GetHealth();
+        int initialComputerHealth = cCharacter.healthSystem.GetHealth();
 
         submittedMoves = pCharacter.actionPoints == 0; //Skips turn without waiting if have no AP
 
@@ -171,7 +191,9 @@ public class TurnManager : MonoBehaviour
         SelectMoveUI.I.ResetMoveSelection();
 
         yield return new WaitForSeconds(GameManager.I.moveDelay); //Wait for rest actions to complete
+        yield return StartCoroutine(PrintEffects(pCharacter, cCharacter));
         yield return StartCoroutine(PerformMoves(pAMoves, cAMoves, pDMove, cDMove, pCharacter, cCharacter));
+        CheckStuns(pCharacter, cCharacter, initialPlayerHealth, initialComputerHealth);
         Debug.Log("Turn end");
     }
 
@@ -260,37 +282,23 @@ public class TurnManager : MonoBehaviour
     private IEnumerator PerformMoves(List<AttackSO> ms1, List<AttackSO> ms2, DefendSO d1, DefendSO d2, Character c1, Character c2)
     {
         int maxMoves = Mathf.Max(ms1.Count, ms2.Count);
-
-        //If no defensive moves for a fighter, apply bonus damage
-        //cM.playerNoDefend = (d1 == null) ? true : false;
-        //cM.enemyNoDefend = (d2 == null) ? true : false;
-        //Debug.Log($"playerNoDefend: {cM.playerNoDefend} enemyNoDefend: {cM.enemyNoDefend}");
+        Debug.Log($"Max moves: {maxMoves}");
 
         for (int i = 0; i < maxMoves; i++)
         {
             Debug.Log("Move " + i);
             if(!running) yield break;
-            
-
             if (i < ms1.Count && c1.TryGetEffect(Effect.Prone)==null)
             {
                 //Note: RunningIsFalse event may be triggered in CM which is listened to in this script (running = false; executed).
-                cM.PerformMovePair(ms1[i], d2, c1, c2, c1.name, player: true);
-                foreach ((string message, int damage) statusinfo in cM.playerStatusLog)
-                {
-                    CombatEvents.RaiseLogUpdate(statusinfo.message);
-                    if (statusinfo.damage >= 0)
-                    {
-                        c2.healthSystem.TakeDamage(statusinfo.damage);
-                        CombatEvents.RaiseDamageDealt(statusinfo.damage, c2);
-                    }
-                        
-                    yield return new WaitForSeconds(GameManager.I.moveDelay);
-                }
-                cM.playerStatusLog.Clear();
+                cM.PerformMovePair(ms1[i], d2, c1, c2, c1.name, playerMove: true);
+
+                //Debug.Log($"stun: {cM.enemyStatusLog.FirstOrDefault()}");
                 OutputHealth(c1, c2);
+
                 yield return new WaitForSeconds(GameManager.I.moveDelay);
             }
+            yield return StartCoroutine(cM.PrintEffects(c2, playerMove: true));
 
             bool proneMoveUsed = false;
 
@@ -298,24 +306,13 @@ public class TurnManager : MonoBehaviour
             if (i < ms2.Count && c2.TryGetEffect(Effect.Prone) == null)
             {
                 (ms2, proneMoveUsed) = ProneMoveSwap(c1, c2, ms2, i, proneMoveUsed);
-                cM.PerformMovePair(ms2[i], d1, c2, c1, c2.name, player: false);
-                foreach ((string message, int damage) statusinfo in cM.enemyStatusLog)
-                {
-                    CombatEvents.RaiseLogUpdate(statusinfo.message);
-                    if (statusinfo.damage >= 0)
-                    {
-                        c1.healthSystem.TakeDamage(statusinfo.damage);
-                        CombatEvents.RaiseDamageDealt(statusinfo.damage, c1);
-                    }
-
-                    yield return new WaitForSeconds(GameManager.I.moveDelay);
-                }
-                cM.enemyStatusLog.Clear();
+                cM.PerformMovePair(ms2[i], d1, c2, c1, c2.name, playerMove: false);
+                
                 OutputHealth(c1, c2);
 
                 yield return new WaitForSeconds(GameManager.I.moveDelay);
             }
-
+            yield return StartCoroutine(cM.PrintEffects(c1, playerMove: false));
         }
     }
 
@@ -357,7 +354,7 @@ public class TurnManager : MonoBehaviour
     (List<AttackSO>, bool) ProneMoveSwap(Character player, Character enemy, List<AttackSO> eMoves, int index, bool proneMoveUsed)
     {
         List<AttackChance> attackChances = new List<AttackChance>(enemy.cSO.attackChances);
-        Debug.Log("Prone Swap");
+        //Debug.Log("Prone Swap");
         if (player.TryGetEffect(Effect.Prone) != null && !proneMoveUsed
             && attackChances.Any(a => a.weight == MoveWeight.UseOnProne))
         {
@@ -371,5 +368,47 @@ public class TurnManager : MonoBehaviour
         }
         return (eMoves, proneMoveUsed);
     }
+
+    void CheckStuns(Character pCharacter, Character cCharacter, int initialPlayerHealth, int initialComputerHealth)
+    {
+        if (pCharacter) 
+        {
+            if (pCharacter.healthSystem.GetHealth() >= initialPlayerHealth) pCharacter.HealStun();
+            if (pCharacter.CheckStun()) cM.playerStatusLog.Add(("Player is stunned!", 0));
+        }
+        
+        if (cCharacter)
+        {
+            if (cCharacter.healthSystem.GetHealth() >= initialComputerHealth) cCharacter.HealStun();
+            if (cCharacter.CheckStun()) cM.enemyStatusLog.Add(($"{cCharacter.name} is stunned!", 0));
+        }
+        Debug.Log($"stun: {cM.enemyStatusLog.FirstOrDefault()}");
+            
+    }
 }
 
+
+
+/*
+ * if(!running) yield break;
+            if (i < ms1.Count && c1.TryGetEffect(Effect.Prone)==null)
+            {
+                //Note: RunningIsFalse event may be triggered in CM which is listened to in this script (running = false; executed).
+                cM.PerformMovePair(ms1[i], d2, c1, c2, c1.name, player: true);
+                Debug.Log($"stun: {cM.enemyStatusLog.FirstOrDefault()}");
+                foreach ((string message, int damage) statusinfo in cM.playerStatusLog)
+                {
+                    CombatEvents.RaiseLogUpdate(statusinfo.message);
+                    if (statusinfo.damage >= 0)
+                    {
+                        c2.healthSystem.TakeDamage(statusinfo.damage);
+                        CombatEvents.RaiseDamageDealt(statusinfo.damage, c2);
+                    }
+                        
+                    yield return new WaitForSeconds(GameManager.I.moveDelay);
+                }
+                cM.playerStatusLog.Clear();
+                OutputHealth(c1, c2);
+                yield return new WaitForSeconds(GameManager.I.moveDelay);
+            }
+ */

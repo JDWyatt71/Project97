@@ -1,0 +1,59 @@
+[
+  {
+    "event_type": "upgrade_chosen",
+    "timestamp_utc": "2026-06-19T09:19:56.1218607Z",
+    "data": {
+      "level": 1,
+      "type": "move_unlock",
+      "value": "Guard",
+      "run_id": "e52fb772-086e-49e4-8fe6-53f47e940eed",
+      "sessionId": "1e85bf8d-d0b5-4e8c-962d-6a480f212f45"
+    }
+  },
+  {
+    "event_type": "fight_start",
+    "timestamp_utc": "2026-06-19T09:19:56.1253820Z",
+    "data": {
+      "fight_id": "c38ca800-aaa7-4e2b-8117-aa5c665d938e",
+      "stage_id": "c38ca800-aaa7-4e2b-8117-aa5c665d938e",
+      "start_time": 3.37686229,
+      "sessionId": "1e85bf8d-d0b5-4e8c-962d-6a480f212f45"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-19T09:20:04.5702704Z",
+    "data": {
+      "move_name": "Medium Punch",
+      "sessionId": "1e85bf8d-d0b5-4e8c-962d-6a480f212f45",
+      "user_type": "Player (Character)",
+      "attack_result": "hit",
+      "total_damage": 3,
+      "target_type": "Dojo Challenger (Character)"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-19T09:20:05.5678035Z",
+    "data": {
+      "move_name": "Low Spin Kick",
+      "sessionId": "1e85bf8d-d0b5-4e8c-962d-6a480f212f45",
+      "user_type": "Dojo Challenger (Character)",
+      "attack_result": "guardedHit",
+      "total_damage": 4,
+      "target_type": "Player (Character)"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-19T09:20:06.5666569Z",
+    "data": {
+      "move_name": "Low Spin Kick",
+      "sessionId": "1e85bf8d-d0b5-4e8c-962d-6a480f212f45",
+      "user_type": "Player (Character)",
+      "attack_result": "dodged",
+      "total_damage": 0,
+      "target_type": "Dojo Challenger (Character)"
+    }
+  }
+]

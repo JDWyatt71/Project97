@@ -4,8 +4,10 @@ using System.Collections;
 using System.Reflection;
 using System.Text;
 using UnityEngine;
+using System;
 
 [CreateAssetMenu(menuName = "ScriptableObjects/Item")]
+[Serializable]
 public class ItemSO : ScriptableObject
 {
     public Sprite sprite;

@@ -1,0 +1,30 @@
+[
+  {
+    "event_type": "upgrade_chosen",
+    "timestamp_utc": "2026-12-01T18:53:23.4402795Z",
+    "data": {
+      "level": 2,
+      "type": "move_unlock",
+      "value": "Underpunch",
+      "run_id": "84a02554-4034-427e-b9c4-5b27a572b04f",
+      "sessionId": "10246827-e37f-458c-b5cf-9aaef57f0002"
+    }
+  },
+  {
+    "event_type": "fight_start",
+    "timestamp_utc": "2026-12-01T18:53:23.4441751Z",
+    "data": {
+      "fight_id": "f27b6a63-218c-48e1-8745-db724c3d1704",
+      "stage_id": "f27b6a63-218c-48e1-8745-db724c3d1704",
+      "start_time": 27.9187279,
+      "sessionId": "10246827-e37f-458c-b5cf-9aaef57f0002"
+    }
+  },
+  {
+    "event_type": "game_quit",
+    "timestamp_utc": "2026-12-01T18:53:44.5277366Z",
+    "data": {
+      "sessionId": "10246827-e37f-458c-b5cf-9aaef57f0002"
+    }
+  }
+]

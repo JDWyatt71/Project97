@@ -1,0 +1,69 @@
+[
+  {
+    "event_type": "upgrade_chosen",
+    "timestamp_utc": "2026-06-20T09:34:50.2963104Z",
+    "data": {
+      "level": 1,
+      "type": "move_unlock",
+      "value": "Block",
+      "run_id": "9c47085c-a416-4a7c-a890-a95dde297c12",
+      "sessionId": "a2be51cd-558d-49f6-8704-f91e4271e67a"
+    }
+  },
+  {
+    "event_type": "fight_start",
+    "timestamp_utc": "2026-06-20T09:34:50.2993582Z",
+    "data": {
+      "fight_id": "e8fc4cc5-691e-4b69-a419-62451ace463b",
+      "stage_id": "e8fc4cc5-691e-4b69-a419-62451ace463b",
+      "start_time": 4.40430975,
+      "sessionId": "a2be51cd-558d-49f6-8704-f91e4271e67a"
+    }
+  },
+  {
+    "event_type": "status_applied",
+    "timestamp_utc": "2026-06-20T09:34:52.4921954Z",
+    "data": {
+      "status_name": "Blindness",
+      "sessionId": "a2be51cd-558d-49f6-8704-f91e4271e67a",
+      "target_type": "Dojo Challenger (Character)",
+      "source_move": "High Push Kick"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-20T09:34:52.4921954Z",
+    "data": {
+      "move_name": "High Push Kick",
+      "sessionId": "a2be51cd-558d-49f6-8704-f91e4271e67a",
+      "user_type": "Player (Character)",
+      "attack_result": "hit",
+      "total_damage": 6,
+      "target_type": "Dojo Challenger (Character)"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-20T09:34:53.4895307Z",
+    "data": {
+      "move_name": "High Punch",
+      "sessionId": "a2be51cd-558d-49f6-8704-f91e4271e67a",
+      "user_type": "Dojo Challenger (Character)",
+      "attack_result": "hit",
+      "total_damage": 4,
+      "target_type": "Player (Character)"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-20T09:34:54.4956603Z",
+    "data": {
+      "move_name": "Medium Punch",
+      "sessionId": "a2be51cd-558d-49f6-8704-f91e4271e67a",
+      "user_type": "Dojo Challenger (Character)",
+      "attack_result": "hit",
+      "total_damage": 3,
+      "target_type": "Player (Character)"
+    }
+  }
+]

@@ -1,0 +1,228 @@
+[
+  {
+    "event_type": "upgrade_chosen",
+    "timestamp_utc": "2026-06-20T09:14:50.9800768Z",
+    "data": {
+      "level": 1,
+      "type": "move_unlock",
+      "value": "Block",
+      "run_id": "c1302f77-790c-4760-9f54-2d1bbbb6b65a",
+      "sessionId": "5e8b226d-17a1-46f6-a187-39efd73534af"
+    }
+  },
+  {
+    "event_type": "fight_start",
+    "timestamp_utc": "2026-06-20T09:14:50.9836427Z",
+    "data": {
+      "fight_id": "c30141f7-6b50-4ad8-b9e2-79bd2b17bf42",
+      "stage_id": "c30141f7-6b50-4ad8-b9e2-79bd2b17bf42",
+      "start_time": 6.240469,
+      "sessionId": "5e8b226d-17a1-46f6-a187-39efd73534af"
+    }
+  },
+  {
+    "event_type": "status_applied",
+    "timestamp_utc": "2026-06-20T09:14:55.6250254Z",
+    "data": {
+      "status_name": "Blindness",
+      "sessionId": "5e8b226d-17a1-46f6-a187-39efd73534af",
+      "target_type": "Dojo Challenger (Character)",
+      "source_move": "High Spin Kick"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-20T09:14:55.6250254Z",
+    "data": {
+      "move_name": "High Spin Kick",
+      "sessionId": "5e8b226d-17a1-46f6-a187-39efd73534af",
+      "user_type": "Player (Character)",
+      "attack_result": "hit",
+      "total_damage": 8,
+      "target_type": "Dojo Challenger (Character)"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-20T09:14:56.6197797Z",
+    "data": {
+      "move_name": "Medium Spin Kick",
+      "sessionId": "5e8b226d-17a1-46f6-a187-39efd73534af",
+      "user_type": "Dojo Challenger (Character)",
+      "attack_result": "dodged",
+      "total_damage": 0,
+      "target_type": "Player (Character)"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-20T09:14:57.6191745Z",
+    "data": {
+      "move_name": "Medium Spin Kick",
+      "sessionId": "5e8b226d-17a1-46f6-a187-39efd73534af",
+      "user_type": "Player (Character)",
+      "attack_result": "dodged",
+      "total_damage": 0,
+      "target_type": "Dojo Challenger (Character)"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-20T09:15:04.7800556Z",
+    "data": {
+      "move_name": "High Spin Kick",
+      "sessionId": "5e8b226d-17a1-46f6-a187-39efd73534af",
+      "user_type": "Player (Character)",
+      "attack_result": "dodged",
+      "total_damage": 0,
+      "target_type": "Dojo Challenger (Character)"
+    }
+  },
+  {
+    "event_type": "status_applied",
+    "timestamp_utc": "2026-06-20T09:15:05.7832433Z",
+    "data": {
+      "status_name": "Blindness",
+      "sessionId": "5e8b226d-17a1-46f6-a187-39efd73534af",
+      "target_type": "Player (Character)",
+      "source_move": "High Punch"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-20T09:15:05.7832433Z",
+    "data": {
+      "move_name": "High Punch",
+      "sessionId": "5e8b226d-17a1-46f6-a187-39efd73534af",
+      "user_type": "Dojo Challenger (Character)",
+      "attack_result": "hit",
+      "total_damage": 3,
+      "target_type": "Player (Character)"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-20T09:15:06.7853573Z",
+    "data": {
+      "move_name": "Medium Spin Kick",
+      "sessionId": "5e8b226d-17a1-46f6-a187-39efd73534af",
+      "user_type": "Player (Character)",
+      "attack_result": "hit",
+      "total_damage": 7,
+      "target_type": "Dojo Challenger (Character)"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-20T09:15:12.2849495Z",
+    "data": {
+      "move_name": "High Spin Kick",
+      "sessionId": "5e8b226d-17a1-46f6-a187-39efd73534af",
+      "user_type": "Player (Character)",
+      "attack_result": "hit",
+      "total_damage": 7,
+      "target_type": "Dojo Challenger (Character)"
+    }
+  },
+  {
+    "event_type": "status_applied",
+    "timestamp_utc": "2026-06-20T09:15:13.2891537Z",
+    "data": {
+      "status_name": "Bind",
+      "sessionId": "5e8b226d-17a1-46f6-a187-39efd73534af",
+      "target_type": "Player (Character)",
+      "source_move": "Pummel"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-20T09:15:13.2891537Z",
+    "data": {
+      "move_name": "Pummel",
+      "sessionId": "5e8b226d-17a1-46f6-a187-39efd73534af",
+      "user_type": "Dojo Challenger (Character)",
+      "attack_result": "hit",
+      "total_damage": 3,
+      "target_type": "Player (Character)"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-20T09:15:17.2924578Z",
+    "data": {
+      "move_name": "Medium Spin Kick",
+      "sessionId": "5e8b226d-17a1-46f6-a187-39efd73534af",
+      "user_type": "Player (Character)",
+      "attack_result": "hit",
+      "total_damage": 8,
+      "target_type": "Dojo Challenger (Character)"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-20T09:15:24.0208707Z",
+    "data": {
+      "move_name": "Underpunch",
+      "sessionId": "5e8b226d-17a1-46f6-a187-39efd73534af",
+      "user_type": "Player (Character)",
+      "attack_result": "hit",
+      "total_damage": 7,
+      "target_type": "Dojo Challenger (Character)"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-20T09:15:25.0213052Z",
+    "data": {
+      "move_name": "Low Spin Kick",
+      "sessionId": "5e8b226d-17a1-46f6-a187-39efd73534af",
+      "user_type": "Dojo Challenger (Character)",
+      "attack_result": "dodged",
+      "total_damage": 0,
+      "target_type": "Player (Character)"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-20T09:15:26.0214819Z",
+    "data": {
+      "move_name": "Medium Spin Kick",
+      "sessionId": "5e8b226d-17a1-46f6-a187-39efd73534af",
+      "user_type": "Player (Character)",
+      "attack_result": "dodged",
+      "total_damage": 0,
+      "target_type": "Dojo Challenger (Character)"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-20T09:15:27.0238923Z",
+    "data": {
+      "move_name": "Taunt",
+      "sessionId": "5e8b226d-17a1-46f6-a187-39efd73534af",
+      "user_type": "Dojo Challenger (Character)",
+      "attack_result": "hit",
+      "total_damage": 0,
+      "target_type": "Player (Character)"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-20T09:16:39.0512693Z",
+    "data": {
+      "move_name": "Underpunch",
+      "sessionId": "5e8b226d-17a1-46f6-a187-39efd73534af",
+      "user_type": "Player (Character)",
+      "attack_result": "hit",
+      "total_damage": 6,
+      "target_type": "Dojo Challenger (Character)"
+    }
+  },
+  {
+    "event_type": "game_quit",
+    "timestamp_utc": "2026-06-20T09:24:59.9551388Z",
+    "data": {
+      "sessionId": "5e8b226d-17a1-46f6-a187-39efd73534af"
+    }
+  }
+]

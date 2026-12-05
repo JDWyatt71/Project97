@@ -1,0 +1,272 @@
+[
+  {
+    "event_type": "upgrade_chosen",
+    "timestamp_utc": "2026-06-20T09:30:59.9739262Z",
+    "data": {
+      "level": 1,
+      "type": "move_unlock",
+      "value": "Block",
+      "run_id": "7e1f7893-7e28-4e23-921d-a6ddea2a189c",
+      "sessionId": "56f56333-f35c-45af-8847-5d050a43fd94"
+    }
+  },
+  {
+    "event_type": "fight_start",
+    "timestamp_utc": "2026-06-20T09:30:59.9764167Z",
+    "data": {
+      "fight_id": "4a477754-04ae-4a8d-88f9-e5506ad66420",
+      "stage_id": "4a477754-04ae-4a8d-88f9-e5506ad66420",
+      "start_time": 3.61122727,
+      "sessionId": "56f56333-f35c-45af-8847-5d050a43fd94"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-20T09:31:04.2377756Z",
+    "data": {
+      "move_name": "Medium Punch",
+      "sessionId": "56f56333-f35c-45af-8847-5d050a43fd94",
+      "user_type": "Player (Character)",
+      "attack_result": "hit",
+      "total_damage": 3,
+      "target_type": "Dojo Challenger (Character)"
+    }
+  },
+  {
+    "event_type": "status_applied",
+    "timestamp_utc": "2026-06-20T09:31:05.2435182Z",
+    "data": {
+      "status_name": "Wind",
+      "sessionId": "56f56333-f35c-45af-8847-5d050a43fd94",
+      "target_type": "Player (Character)",
+      "source_move": "Medium Punch"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-20T09:31:05.2435182Z",
+    "data": {
+      "move_name": "Medium Punch",
+      "sessionId": "56f56333-f35c-45af-8847-5d050a43fd94",
+      "user_type": "Dojo Challenger (Character)",
+      "attack_result": "hit",
+      "total_damage": 3,
+      "target_type": "Player (Character)"
+    }
+  },
+  {
+    "event_type": "status_applied",
+    "timestamp_utc": "2026-06-20T09:31:06.2413423Z",
+    "data": {
+      "status_name": "Blindness",
+      "sessionId": "56f56333-f35c-45af-8847-5d050a43fd94",
+      "target_type": "Dojo Challenger (Character)",
+      "source_move": "High Punch"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-20T09:31:06.2413423Z",
+    "data": {
+      "move_name": "High Punch",
+      "sessionId": "56f56333-f35c-45af-8847-5d050a43fd94",
+      "user_type": "Player (Character)",
+      "attack_result": "hit",
+      "total_damage": 4,
+      "target_type": "Dojo Challenger (Character)"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-20T09:31:07.2408691Z",
+    "data": {
+      "move_name": "High Punch",
+      "sessionId": "56f56333-f35c-45af-8847-5d050a43fd94",
+      "user_type": "Dojo Challenger (Character)",
+      "attack_result": "hit",
+      "total_damage": 3,
+      "target_type": "Player (Character)"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-20T09:31:11.0854476Z",
+    "data": {
+      "move_name": "Medium Spin Kick",
+      "sessionId": "56f56333-f35c-45af-8847-5d050a43fd94",
+      "user_type": "Player (Character)",
+      "attack_result": "guardedHit",
+      "total_damage": 4,
+      "target_type": "Dojo Challenger (Character)"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-20T09:31:12.0872950Z",
+    "data": {
+      "move_name": "High Punch",
+      "sessionId": "56f56333-f35c-45af-8847-5d050a43fd94",
+      "user_type": "Dojo Challenger (Character)",
+      "attack_result": "hit",
+      "total_damage": 3,
+      "target_type": "Player (Character)"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-20T09:31:13.0897618Z",
+    "data": {
+      "move_name": "High Push Kick",
+      "sessionId": "56f56333-f35c-45af-8847-5d050a43fd94",
+      "user_type": "Player (Character)",
+      "attack_result": "hit",
+      "total_damage": 5,
+      "target_type": "Dojo Challenger (Character)"
+    }
+  },
+  {
+    "event_type": "status_applied",
+    "timestamp_utc": "2026-06-20T09:31:14.0928653Z",
+    "data": {
+      "status_name": "Enraged",
+      "sessionId": "56f56333-f35c-45af-8847-5d050a43fd94",
+      "target_type": "Player (Character)",
+      "source_move": "Taunt"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-20T09:31:14.0928653Z",
+    "data": {
+      "move_name": "Taunt",
+      "sessionId": "56f56333-f35c-45af-8847-5d050a43fd94",
+      "user_type": "Dojo Challenger (Character)",
+      "attack_result": "hit",
+      "total_damage": 0,
+      "target_type": "Player (Character)"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-20T09:31:26.5752140Z",
+    "data": {
+      "move_name": "Medium Punch",
+      "sessionId": "56f56333-f35c-45af-8847-5d050a43fd94",
+      "user_type": "Player (Character)",
+      "attack_result": "hit",
+      "total_damage": 3,
+      "target_type": "Dojo Challenger (Character)"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-20T09:31:27.5768470Z",
+    "data": {
+      "move_name": "Medium Punch",
+      "sessionId": "56f56333-f35c-45af-8847-5d050a43fd94",
+      "user_type": "Dojo Challenger (Character)",
+      "attack_result": "hit",
+      "total_damage": 3,
+      "target_type": "Player (Character)"
+    }
+  },
+  {
+    "event_type": "status_applied",
+    "timestamp_utc": "2026-06-20T09:31:28.5787701Z",
+    "data": {
+      "status_name": "Enraged",
+      "sessionId": "56f56333-f35c-45af-8847-5d050a43fd94",
+      "target_type": "Player (Character)",
+      "source_move": "Taunt"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-20T09:31:28.5787701Z",
+    "data": {
+      "move_name": "Taunt",
+      "sessionId": "56f56333-f35c-45af-8847-5d050a43fd94",
+      "user_type": "Dojo Challenger (Character)",
+      "attack_result": "hit",
+      "total_damage": 0,
+      "target_type": "Player (Character)"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-20T09:31:34.0708136Z",
+    "data": {
+      "move_name": "Medium Spin Kick",
+      "sessionId": "56f56333-f35c-45af-8847-5d050a43fd94",
+      "user_type": "Player (Character)",
+      "attack_result": "dodged",
+      "total_damage": 0,
+      "target_type": "Dojo Challenger (Character)"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-20T09:31:35.0733853Z",
+    "data": {
+      "move_name": "High Punch",
+      "sessionId": "56f56333-f35c-45af-8847-5d050a43fd94",
+      "user_type": "Dojo Challenger (Character)",
+      "attack_result": "hit",
+      "total_damage": 4,
+      "target_type": "Player (Character)"
+    }
+  },
+  {
+    "event_type": "status_applied",
+    "timestamp_utc": "2026-06-20T09:31:36.0761546Z",
+    "data": {
+      "status_name": "Blindness",
+      "sessionId": "56f56333-f35c-45af-8847-5d050a43fd94",
+      "target_type": "Dojo Challenger (Character)",
+      "source_move": "High Push Kick"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-20T09:31:36.0761546Z",
+    "data": {
+      "move_name": "High Push Kick",
+      "sessionId": "56f56333-f35c-45af-8847-5d050a43fd94",
+      "user_type": "Player (Character)",
+      "attack_result": "hit",
+      "total_damage": 7,
+      "target_type": "Dojo Challenger (Character)"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-20T09:31:37.0769365Z",
+    "data": {
+      "move_name": "Medium Punch",
+      "sessionId": "56f56333-f35c-45af-8847-5d050a43fd94",
+      "user_type": "Dojo Challenger (Character)",
+      "attack_result": "hit",
+      "total_damage": 3,
+      "target_type": "Player (Character)"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-20T09:31:47.0395835Z",
+    "data": {
+      "move_name": "High Punch",
+      "sessionId": "56f56333-f35c-45af-8847-5d050a43fd94",
+      "user_type": "Player (Character)",
+      "attack_result": "hit",
+      "total_damage": 3,
+      "target_type": "Dojo Challenger (Character)"
+    }
+  },
+  {
+    "event_type": "game_quit",
+    "timestamp_utc": "2026-06-20T09:31:50.9013842Z",
+    "data": {
+      "sessionId": "56f56333-f35c-45af-8847-5d050a43fd94"
+    }
+  }
+]

@@ -1,0 +1,9 @@
+[
+  {
+    "event_type": "game_quit",
+    "timestamp_utc": "2026-12-01T19:18:52.8424513Z",
+    "data": {
+      "sessionId": null
+    }
+  }
+]

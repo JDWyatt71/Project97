@@ -1,0 +1,30 @@
+[
+  {
+    "event_type": "upgrade_chosen",
+    "timestamp_utc": "2026-12-01T20:01:50.3630230Z",
+    "data": {
+      "level": 2,
+      "type": "move_unlock",
+      "value": "High Push Kick",
+      "run_id": null,
+      "sessionId": null
+    }
+  },
+  {
+    "event_type": "fight_start",
+    "timestamp_utc": "2026-12-01T20:01:50.3679521Z",
+    "data": {
+      "fight_id": "434744e5-3661-4b63-96fb-1fdc6796df5b",
+      "stage_id": "434744e5-3661-4b63-96fb-1fdc6796df5b",
+      "start_time": 15.7864676,
+      "sessionId": null
+    }
+  },
+  {
+    "event_type": "game_quit",
+    "timestamp_utc": "2026-12-01T20:01:57.0915327Z",
+    "data": {
+      "sessionId": null
+    }
+  }
+]

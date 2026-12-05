@@ -12,6 +12,7 @@ public class CharacterSO : ScriptableObject
     public Sprite sprite;
     public int hitPoints;
     public int attack;
+    public int stunGauge;
     public float accuracy;
     public float evasion;
     public List<AttackSO> aMoves;

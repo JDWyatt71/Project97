@@ -1,0 +1,64 @@
+[
+  {
+    "event_type": "upgrade_chosen",
+    "timestamp_utc": "2026-06-20T16:18:39.0255592Z",
+    "data": {
+      "level": 1,
+      "type": "move_unlock",
+      "value": "Block",
+      "run_id": "77a8b073-eb3a-4f05-8c4e-ad069a812fe1",
+      "sessionId": "ce642c7a-e65d-4df2-afff-5ab52106ee1e"
+    }
+  },
+  {
+    "event_type": "fight_start",
+    "timestamp_utc": "2026-06-20T16:18:39.0326312Z",
+    "data": {
+      "fight_id": "1e63fda8-b144-4603-8f10-dd98b48584b3",
+      "stage_id": "1e63fda8-b144-4603-8f10-dd98b48584b3",
+      "start_time": 3.70616651,
+      "sessionId": "ce642c7a-e65d-4df2-afff-5ab52106ee1e"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-20T16:18:43.3977397Z",
+    "data": {
+      "move_name": "Medium Punch",
+      "sessionId": "ce642c7a-e65d-4df2-afff-5ab52106ee1e",
+      "user_type": "Dojo Challenger (Character)",
+      "attack_result": "blocked",
+      "total_damage": 3,
+      "target_type": "Player (Character)"
+    }
+  },
+  {
+    "event_type": "status_applied",
+    "timestamp_utc": "2026-06-20T16:18:44.3933765Z",
+    "data": {
+      "status_name": "Bind",
+      "sessionId": "ce642c7a-e65d-4df2-afff-5ab52106ee1e",
+      "target_type": "Player (Character)",
+      "source_move": "Pummel"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-20T16:18:44.3933765Z",
+    "data": {
+      "move_name": "Pummel",
+      "sessionId": "ce642c7a-e65d-4df2-afff-5ab52106ee1e",
+      "user_type": "Dojo Challenger (Character)",
+      "attack_result": "guardedHit",
+      "total_damage": 3,
+      "target_type": "Player (Character)"
+    }
+  },
+  {
+    "event_type": "game_quit",
+    "timestamp_utc": "2026-06-20T16:45:48.1934892Z",
+    "data": {
+      "sessionId": "ce642c7a-e65d-4df2-afff-5ab52106ee1e"
+    }
+  }
+]

@@ -1,0 +1,71 @@
+[
+  {
+    "event_type": "upgrade_chosen",
+    "timestamp_utc": "2026-06-23T09:33:25.2560295Z",
+    "data": {
+      "level": 1,
+      "type": "move_unlock",
+      "value": "Block",
+      "run_id": "441543a9-963e-415d-ab3b-47e9edcba27e",
+      "sessionId": "c5f10464-c87f-4f15-b820-a6d1a70aa75d"
+    }
+  },
+  {
+    "event_type": "fight_start",
+    "timestamp_utc": "2026-06-23T09:33:25.2595459Z",
+    "data": {
+      "fight_id": "f2fb3948-bdf5-441c-98ab-da3a0a0f1661",
+      "stage_id": "f2fb3948-bdf5-441c-98ab-da3a0a0f1661",
+      "start_time": 4.81117,
+      "sessionId": "c5f10464-c87f-4f15-b820-a6d1a70aa75d"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-23T09:33:42.8487546Z",
+    "data": {
+      "move_name": "Low Spin Kick",
+      "sessionId": "c5f10464-c87f-4f15-b820-a6d1a70aa75d",
+      "user_type": "Player (Character)",
+      "attack_result": "hit",
+      "total_damage": 7,
+      "target_type": "Dojo Challenger (Character)"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-23T09:33:43.8521277Z",
+    "data": {
+      "move_name": "Medium Punch",
+      "sessionId": "c5f10464-c87f-4f15-b820-a6d1a70aa75d",
+      "user_type": "Dojo Challenger (Character)",
+      "attack_result": "hit",
+      "total_damage": 4,
+      "target_type": "Player (Character)"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-23T09:33:44.8621758Z",
+    "data": {
+      "move_name": "Taunt",
+      "sessionId": "c5f10464-c87f-4f15-b820-a6d1a70aa75d",
+      "user_type": "Dojo Challenger (Character)",
+      "attack_result": "hit",
+      "total_damage": 0,
+      "target_type": "Player (Character)"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-23T09:33:57.9006929Z",
+    "data": {
+      "move_name": "Low Spin Kick",
+      "sessionId": "c5f10464-c87f-4f15-b820-a6d1a70aa75d",
+      "user_type": "Player (Character)",
+      "attack_result": "dodged",
+      "total_damage": 0,
+      "target_type": "Dojo Challenger (Character)"
+    }
+  }
+]

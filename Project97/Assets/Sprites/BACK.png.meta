@@ -109,12 +109,12 @@ TextureImporter:
       name: BACK_0
       rect:
         serializedVersion: 2
-        x: 55
-        y: 519
-        width: 298
-        height: 154
+        x: 156
+        y: 585
+        width: 483
+        height: 164
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -131,12 +131,12 @@ TextureImporter:
       name: BACK_1
       rect:
         serializedVersion: 2
-        x: 455
-        y: 519
-        width: 298
-        height: 154
+        x: 163
+        y: 350
+        width: 469
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -153,12 +153,12 @@ TextureImporter:
       name: BACK_2
       rect:
         serializedVersion: 2
-        x: 55
-        y: 119
-        width: 298
-        height: 154
+        x: 160
+        y: 107
+        width: 486
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -175,7 +175,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: edb0d9e56261ea048b9b56279d79f50d
     internalID: 0
     vertices: []
     indices: 

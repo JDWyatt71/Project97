@@ -1,0 +1,81 @@
+[
+  {
+    "event_type": "upgrade_chosen",
+    "timestamp_utc": "2026-06-19T09:28:20.6734957Z",
+    "data": {
+      "level": 1,
+      "type": "move_unlock",
+      "value": "Guard",
+      "run_id": "5ba0c96f-15c5-4c50-96bb-e3bf6a332925",
+      "sessionId": "fcd9f457-1c10-4234-b176-a667f1aad17e"
+    }
+  },
+  {
+    "event_type": "fight_start",
+    "timestamp_utc": "2026-06-19T09:28:20.6765462Z",
+    "data": {
+      "fight_id": "7932a86f-a954-4e01-8237-67d3e9135ff4",
+      "stage_id": "7932a86f-a954-4e01-8237-67d3e9135ff4",
+      "start_time": 2.81186867,
+      "sessionId": "fcd9f457-1c10-4234-b176-a667f1aad17e"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-19T09:28:23.3050168Z",
+    "data": {
+      "move_name": "Underpunch",
+      "sessionId": "fcd9f457-1c10-4234-b176-a667f1aad17e",
+      "user_type": "Player (Character)",
+      "attack_result": "hit",
+      "total_damage": 7,
+      "target_type": "Dojo Challenger (Character)"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-19T09:28:24.3057652Z",
+    "data": {
+      "move_name": "Taunt",
+      "sessionId": "fcd9f457-1c10-4234-b176-a667f1aad17e",
+      "user_type": "Dojo Challenger (Character)",
+      "attack_result": "hit",
+      "total_damage": 0,
+      "target_type": "Player (Character)"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-19T09:28:25.3038903Z",
+    "data": {
+      "move_name": "Low Spin Kick",
+      "sessionId": "fcd9f457-1c10-4234-b176-a667f1aad17e",
+      "user_type": "Player (Character)",
+      "attack_result": "guardedHit",
+      "total_damage": 4,
+      "target_type": "Dojo Challenger (Character)"
+    }
+  },
+  {
+    "event_type": "status_applied",
+    "timestamp_utc": "2026-06-19T09:28:26.3096604Z",
+    "data": {
+      "status_name": "Blindness",
+      "sessionId": "fcd9f457-1c10-4234-b176-a667f1aad17e",
+      "target_type": "Player (Character)",
+      "source_move": "High Punch"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-06-19T09:28:26.3096604Z",
+    "data": {
+      "move_name": "High Punch",
+      "sessionId": "fcd9f457-1c10-4234-b176-a667f1aad17e",
+      "user_type": "Dojo Challenger (Character)",
+      "attack_result": "hit",
+      "total_damage": 3,
+      "target_type": "Player (Character)"
+    }
+  }
+]

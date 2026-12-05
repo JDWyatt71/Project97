@@ -1,0 +1,61 @@
+[
+  {
+    "event_type": "upgrade_chosen",
+    "timestamp_utc": "2026-12-04T20:13:52.4009843Z",
+    "data": {
+      "level": 1,
+      "type": "move_unlock",
+      "value": "Guard",
+      "run_id": "f578459a-03fb-487f-a50a-3a6dad03c65d",
+      "sessionId": "646e5cfe-50ff-4de3-806b-0bcbc347c7ed"
+    }
+  },
+  {
+    "event_type": "fight_start",
+    "timestamp_utc": "2026-12-04T20:13:52.4039890Z",
+    "data": {
+      "fight_id": "561e22e8-bcca-4be4-b420-59e89ee12ecd",
+      "stage_id": "561e22e8-bcca-4be4-b420-59e89ee12ecd",
+      "start_time": 2.81868529,
+      "sessionId": "646e5cfe-50ff-4de3-806b-0bcbc347c7ed"
+    }
+  },
+  {
+    "event_type": "move_used",
+    "timestamp_utc": "2026-12-04T20:13:54.9679357Z",
+    "data": {
+      "move_name": "Low Spin Kick",
+      "sessionId": "646e5cfe-50ff-4de3-806b-0bcbc347c7ed",
+      "user_type": "Player (Character)",
+      "attack_result": "hit",
+      "total_damage": 8,
+      "target_type": "Dojo Challenger (Character)"
+    }
+  },
+  {
+    "event_type": "fight_end",
+    "timestamp_utc": "2026-12-04T20:13:55.9719548Z",
+    "data": {
+      "fight_id": "561e22e8-bcca-4be4-b420-59e89ee12ecd",
+      "run_id": "f578459a-03fb-487f-a50a-3a6dad03c65d",
+      "battle_time": 4,
+      "turns": 1,
+      "attack_attempts": 1,
+      "attack_success": 1,
+      "defend_attempts": 0,
+      "defend_success": 0,
+      "hp_left": 150,
+      "player_died": false,
+      "level": 0,
+      "sessionId": "646e5cfe-50ff-4de3-806b-0bcbc347c7ed"
+    }
+  },
+  {
+    "event_type": "stage_complete",
+    "timestamp_utc": "2026-12-04T20:13:55.9762811Z",
+    "data": {
+      "fight_id": "561e22e8-bcca-4be4-b420-59e89ee12ecd",
+      "sessionId": "646e5cfe-50ff-4de3-806b-0bcbc347c7ed"
+    }
+  }
+]
